@@ -1,5 +1,9 @@
 Sidebar   
-[The RMP Benchmark Instances](RMP_Benchmarks)   
+[The RMP Benchmark Instances](RMP_Benchmarks)  
+* [The UPA_small Instances](UPA_small)   
+* [The UPA_medium Instances](UPA_medium)   
+* [The UPA_large Instances](UPA_large)   
+* [The Dept Instances](Dept)
 [The Real World Benchmark Instances](RealWorld_Benchmarks)   
 [The Licence Costs Extensions](LicenseCosts_Extensions)   
 [The Compliance Extensions](Compliance_Extensions)    
