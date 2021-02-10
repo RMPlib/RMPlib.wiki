@@ -1,6 +1,4 @@
 **Institution:**    
 Name:  
-Street:   
-City:    
-Country:       
+Address:     
 Contact:   
