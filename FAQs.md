@@ -12,7 +12,7 @@ As the _RMPlib _was designed as open access library, contributions containing ne
 
 ***
 
-**Q3: How can I cite the _RPMlib_?**   
+**Q3: How can I cite the _RPMlib_ ?**   
 You can find the current version and the corresponding DOI for citation of the RMPlib at [Zenodo](https://zenodo.org/). 
 
 ***
