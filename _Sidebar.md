@@ -5,10 +5,10 @@ Sidebar
 [- The UPA_large Instances](UPA_large)   
 [- The Dept Instances](Dept)    
 
-[The Real World Benchmark Instances](RealWorld_Benchmarks)   
-[The Licence Costs Extensions](LicenseCosts_Extensions)   
-[The Compliance Extensions](Compliance_Extensions)    
+**[The Real World Benchmark Instances](RealWorld_Benchmarks)**   
+   
+**[The Licence Costs Extensions](LicenseCosts_Extensions)**      
 
+**[The Compliance Extensions](Compliance_Extensions)**     
 
-
-[FAQs](FAQs) 
+**[FAQs](FAQs)** 
