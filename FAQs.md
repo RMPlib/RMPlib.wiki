@@ -8,12 +8,12 @@
 ***
 
 **Q2: What kind of contributions to the _RMPlib_ are desired?**      
-As the _RMPlib _was designed as open access library, contributions containing new best solutions for the benchmark instances of the _RMPlib _or contributions containing new benchmark instances, preferably taken from real-world use cases or extensions and instances applicable for other variants of the RMP are strongly encouraged.
+As the _RMPlib_ was designed as open access library, contributions containing new best solutions for the benchmark instances of the _RMPlib_ or contributions containing new benchmark instances, preferably taken from real-world use cases or extensions and instances applicable for other variants of the RMP are strongly encouraged.
 
 ***
 
 **Q3: How can I cite the _RPMlib_?**   
-You can find the current version and the corresponding DOI for citation of the RMPlib at [Zenodo](https://zenodo.org/). 
+You can find the current version and the corresponding DOI for citation of the _RMPlib_ at [Zenodo](https://zenodo.org/). 
 
 ***
 
