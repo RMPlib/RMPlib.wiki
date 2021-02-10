@@ -1,4 +1,5 @@
-**[Home](Home)**
+**Sidebar**   
+**[Home](Home)**   
 **[The RMP Benchmark Instances](RMP_Benchmarks):**   
 [- The UPA_small Instances](UPA_small)   
 [- The UPA_medium Instances](UPA_medium)   
