@@ -16,8 +16,14 @@ As the _RMPlib _was designed as open access library, contributions containing ne
 You can find the current version and the corresponding DOI for citation of the RMPlib at [Zenodo](https://zenodo.org/). 
 
 ***
-  
-**Q4: Is an optimal tour available for every problem instance?**    
-No. However, we are trying to obtain optimal results (at least for the smaller instances) by applying exact methods. For each instance the number of roles from which it was created and can tus be considered an upper bound to the minimum number of roles is given in the corresponding summary page.
+
+**Q4: Where can I find the current best solution to each benchmark?**   
+The current best solutions are listed in the corresponding overview page of each benchmark class.
 
 ***
+  
+**Q5: Is an optimal tour available for every problem instance?**    
+No. However, we are trying to obtain optimal results (at least for the smaller instances) by applying exact methods. For each instance the number of roles from which it was created and can thus be considered an upper bound to the minimum number of roles is given in the corresponding summary page.
+
+***
+
