@@ -5,7 +5,7 @@
     If you want to contribute to the RMPlib, please contact: xxxxxxxxxx@yyyyyyyyyy.xy
 ***
 
-**Q2: What kind of contributions to the RMPlib are desired?**
+**Q2: What kind of contributions to the RMPlib are desired?**      
 As the RMPlib was designed as open access library, contributions
 containing new best solutions for the benchmark instances of
 the RMPlib or contributions containing new benchmark instances,
