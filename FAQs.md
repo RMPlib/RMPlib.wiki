@@ -17,7 +17,7 @@ You can find the current version and the corresponding DOI for citation of the R
 
 ***
   
-Q: Is an optimal tour available for every problem instance?    
-A: No. However, we are trying to obtain optimal results (at least for the smaller instances) by applying exact methods. For each instance the number of roles from which it was created and can tus be considered an upper bound to the minimum number of roles is given in the corresponding summary page.
+**Q4: Is an optimal tour available for every problem instance?**    
+No. However, we are trying to obtain optimal results (at least for the smaller instances) by applying exact methods. For each instance the number of roles from which it was created and can tus be considered an upper bound to the minimum number of roles is given in the corresponding summary page.
 
 ***
