@@ -1,16 +1,22 @@
 # Frequently Asked Questions
 
 ***
-**Q1: How can I contribute to RMPlib?**    
-    If you want to contribute to the RMPlib, please contact: xxxxxxxxxx@yyyyyyyyyy.xy
-***
 
-**Q2: What kind of contributions to the RMPlib are desired?**      
-As the RMPlib was designed as open access library, contributions
-containing new best solutions for the benchmark instances of
-the RMPlib or contributions containing new benchmark instances,
-preferably taken from real-world use cases or extensions and in-
-stances applicable for other variants of the RMP are strongly en-
-couraged.
+**Q1: How can I contribute to _RMPlib_?**    
+    If you want to contribute to the _RMPlib_, please contact: xxxxxxxxxx@yyyyyyyyyy.xy
 
 ***
+
+**Q2: What kind of contributions to the _RMPlib _are desired?**      
+As the _RMPlib _was designed as open access library, contributions containing new best solutions for the benchmark instances of the _RMPlib _or contributions containing new benchmark instances, preferably taken from real-world use cases or extensions and instances applicable for other variants of the RMP are strongly encouraged.
+
+***
+
+**Q3: How can I cite the _RPMlib_?**   
+
+***
+
+
+
+
+You can find the current version and the corresponding DOI for citation of the RMPlib at [Zenodo](https://zenodo.org/). 
