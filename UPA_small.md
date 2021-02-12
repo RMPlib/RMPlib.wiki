@@ -18,7 +18,7 @@ The UPA_small Benchmark instances are created based on UA and PA matrices, that 
 
 ### Results after Pre-Processing
 
-To evaluate the created Benchmark instances, four Pre-Processing steps, in which redundant information is removed from the UPA matrix of the benchmark instance, are conducted to reduce the problem size. Subsequently, the optimization gap Delta, which denotes the difference between the minimum of the two trivial solutions of the Role Minig Problem (whoich equal the number of roles and the number of permissions after reduction) and the Role Bound (given by the underlying number of roles used for the creation of the benchmark instance, which serves as an natural upper bound to the minimum number of roles=, is calculated. The results are presented in Table 2:
+To evaluate the created Benchmark instances, four Pre-Processing steps, in which redundant information is removed from the UPA matrix of the benchmark instance, are conducted to reduce the problem size. Subsequently, the optimization gap Delta, which denotes the difference between the minimum of the two trivial solutions of the Role Mining Problem (which equal the number of roles and the number of permissions after reduction) and the Role Bound (given by the underlying number of roles used for the creation of the benchmark instance, which serves as an natural upper bound to the minimum number of roles), is calculated. The results are presented in Table 2:
 
 | Benchmarks            |      Users| Permissions | rho_UPA | Role Bound | Delta |    
 | --------------------- |:---------:|:-----------:|:-------:|:----------:|:-----:|
