@@ -34,7 +34,7 @@ The results obtained from the four Pre-Processing steps, as well as the optimiza
 
 ***
 ### Best Solutions found
-This Table describes the best solutions found for the Basic Role Mining Problem
+This Table presents the current best solutions found for the Basic Role Mining Problem and is continuously updated:
 
 | Benchmarks            | Role Bound | Best Solution found |    
 | --------------------- |:----------:|:-------------------:|
