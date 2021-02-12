@@ -13,4 +13,4 @@ Here you can find information on the different benchmark instances and extension
 
 
 
-[Dummy-Test Page](Dummy_Test_Page)
+[Dummy Page](Dummy_Test_Page)
