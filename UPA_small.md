@@ -1,6 +1,6 @@
 | Benchmarks    |      Users| Permissions | Roles |
 | ------------- |:---------:|:-----------:|:-----:|
-| UPA_small_1   |           |             |       |
+| **UPA_small_1**   |           |             |       |
 | UPA_small_2   |           |             |       |
 | UPA_small_3   |           |             |       |
 
