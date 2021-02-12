@@ -30,7 +30,7 @@ The results obtained from the four Pre-Processing steps, as well as the optimiza
 This Table describes the best solutions fount for the Basic Role Mining Problem
 
 | Benchmarks            |      Users| Permissions | Role Bound| Best Solution found |    
-| --------------------- |:---------:|:-----------:|:---------:|:-----------------_-:|
+| --------------------- |:---------:|:-----------:|:---------:|:-------------------:|
 | **UPA_small_1.rmp**   |           |             |           |                     |
 | **UPA_small_2.rmp**   |           |             |           |                     |
 | **UPA_small_3.rmp**   |           |             |           |                     |
@@ -40,12 +40,3 @@ This Table describes the best solutions fount for the Basic Role Mining Problem
 | **UPA_small_7.rmp**   |           |             |           |                     |
 | **UPA_small_8.rmp**   |           |             |           |                     |
 
-
-
-Test-Tabelle
-
-| Tabellen      | Sind          | Cool  |
-| ------------- |:-------------:| -----:|
-| Spalte 3 ist  | rechtsbündig  |  GRAD |
-| Spalte 2 ist  | zentriert     | rulez |
-| zebra stripes | are neat      |       |
