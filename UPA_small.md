@@ -4,8 +4,8 @@ The UPA_small Benchmark instances are created based on UA and PA matrices, that 
 
 | Benchmarks            |      Users| Permissions | Roles | rho_UA | rho_PA | rho_UPA |  
 | --------------------- |:---------:|:-----------:|:-----:|:------:|:------:|:-------:|
-| **UPA_small_1.rmp**   |           |             |       |        |        |         |
-| **UPA_small_2.rmp**   |           |             |       |        |        |         |
+| **UPA_small_1.rmp**   |        50 |             |       |        |        |         |
+| **UPA_small_2.rmp**   |        50 |             |       |        |        |         |
 | **UPA_small_3.rmp**   |           |             |       |        |        |         |
 | **UPA_small_4.rmp**   |           |             |       |        |        |         |
 | **UPA_small_5.rmp**   |           |             |       |        |        |         |
