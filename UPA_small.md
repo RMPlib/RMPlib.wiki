@@ -15,8 +15,7 @@ The UPA_small Benchmark instances are created based on UA and PA matrices, that 
 The results obtained from the four Pre-Processing steps, as well as the optimization gap... is presented in Table 2:
 
 
-| Benchmarks        |      Users| Permissions | Roles | rho_UA | rho_PA | rho_UPA |  
-| Benchmarks        |      Users| Permissions | Roles | rho_UA | rho_PA | rho_UPA |  
+| Benchmarks        |      Users\\after| Permissions | Roles | rho_UA | rho_PA | rho_UPA |    
 | ----------------- |:---------:|:-----------:|:-----:|:------:|:------:|:-------:|
 | **UPA_small_1**   |           |             |       |        |        |         |
 | **UPA_small_2**   |           |             |       |        |        |         |
