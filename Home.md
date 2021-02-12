@@ -10,7 +10,3 @@ Here you can find information on the different benchmark instances and extension
 
 
 [FAQs](FAQs) 
-
-
-
-[Dummy Page](Dummy_Test_Page)
