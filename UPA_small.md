@@ -36,14 +36,14 @@ The results obtained from the four Pre-Processing steps, as well as the optimiza
 ### Best Solutions found
 This Table describes the best solutions fount for the Basic Role Mining Problem
 
-| Benchmarks            |      Users| Permissions | Role Bound| Best Solution found |    
-| --------------------- |:---------:|:-----------:|:---------:|:-------------------:|
-| **UPA_small_1.rmp**   |           |             |           |                     |
-| **UPA_small_2.rmp**   |           |             |           |                     |
-| **UPA_small_3.rmp**   |           |             |           |                     |
-| **UPA_small_4.rmp**   |           |             |           |                     |
-| **UPA_small_5.rmp**   |           |             |           |                     |
-| **UPA_small_6.rmp**   |           |             |           |                     |
-| **UPA_small_7.rmp**   |           |             |           |                     |
-| **UPA_small_8.rmp**   |           |             |           |                     |
+| Benchmarks            | Role Bound | Best Solution found |    
+| --------------------- |:----------:|:-------------------:|
+| **UPA_small_1.rmp**   |            |                     |
+| **UPA_small_2.rmp**   |            |                     |
+| **UPA_small_3.rmp**   |            |                     |
+| **UPA_small_4.rmp**   |            |                     |
+| **UPA_small_5.rmp**   |            |                     |
+| **UPA_small_6.rmp**   |            |                     |
+| **UPA_small_7.rmp**   |            |                     |
+| **UPA_small_8.rmp**   |            |                     |
 
