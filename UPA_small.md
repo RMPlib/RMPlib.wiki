@@ -1,6 +1,6 @@
 ### The UPA_small instances
 
-The UPA_small Benchmark instances are created based on UA and PA matrices, that range from 50 to 100 users and ... . An overview on the specific instances is given in Tabel 1:
+The UPA_small Benchmark instances are created based on UA and PA matrices, that range from 50 to 100 users and ... . An overview on the specific instances is given in Table 1:
 
 | Benchmarks            |      Users| Permissions | Roles | rho_UA | rho_PA | rho_UPA |  
 | --------------------- |:---------:|:-----------:|:-----:|:------:|:------:|:-------:|
