@@ -4,14 +4,14 @@ The UPA_small Benchmark instances are created based on UA and PA matrices, that 
 
 | Benchmarks            |      Users| Permissions | Roles | rho_UA | rho_PA | rho_UPA |  
 | --------------------- |:---------:|:-----------:|:-----:|:------:|:------:|:-------:|
-| **UPA_small_1.rmp**   |        50 |          50 |    25 |    0.1 |    0.1 |   0.240 |
-| **UPA_small_2.rmp**   |        50 |          50 |    25 |    0.2 |    0.1 |   0.433 |
-| **UPA_small_3.rmp**   |        50 |         100 |    25 |    0.1 |    0.1 |   0.274 |
-| **UPA_small_4.rmp**   |        50 |         100 |    25 |    0.2 |    0.1 |   0.386 |
-| **UPA_small_5.rmp**   |       100 |         100 |    50 |   0.05 |   0.05 |   0.137 |
-| **UPA_small_6.rmp**   |       100 |         100 |    50 |    0.1 |   0.05 |   0.216 |
-| **UPA_small_7.rmp**   |       100 |         200 |    30 |    0.3 |    0.1 |   0.469 |
-| **UPA_small_8.rmp**   |       100 |         200 |    50 |    0.1 |   0.05 |   0.221 |
+| **UPA_small_01.rmp**   |        50 |          50 |    25 |    0.1 |    0.1 |   0.240 |
+| **UPA_small_02.rmp**   |        50 |          50 |    25 |    0.2 |    0.1 |   0.433 |
+| **UPA_small_03.rmp**   |        50 |         100 |    25 |    0.1 |    0.1 |   0.274 |
+| **UPA_small_04.rmp**   |        50 |         100 |    25 |    0.2 |    0.1 |   0.386 |
+| **UPA_small_05.rmp**   |       100 |         100 |    50 |   0.05 |   0.05 |   0.137 |
+| **UPA_small_06.rmp**   |       100 |         100 |    50 |    0.1 |   0.05 |   0.216 |
+| **UPA_small_07.rmp**   |       100 |         200 |    30 |    0.3 |    0.1 |   0.469 |
+| **UPA_small_08.rmp**   |       100 |         200 |    50 |    0.1 |   0.05 |   0.221 |
 
 
 ***
@@ -22,14 +22,14 @@ To evaluate the created Benchmark instances, four Pre-Processing steps, in which
 
 | Benchmarks            |      Users| Permissions | rho_UPA | Role Bound | Delta |    
 | --------------------- |:---------:|:-----------:|:-------:|:----------:|:-----:|
-| **UPA_small_1.rmp**   |        46 |          41 |   0.282 |         25 |    16 |
-| **UPA_small_2.rmp**   |        50 |          47 |   0.458 |         25 |    22 |
-| **UPA_small_3.rmp**   |        45 |          89 |   0.310 |         25 |    20 |
-| **UPA_small_4.rmp**   |        49 |          78 |   0.457 |         25 |    24 |
-| **UPA_small_5.rmp**   |        95 |          90 |   0.153 |         50 |    40 |
-| **UPA_small_6.rmp**   |       100 |          88 |   0.241 |         50 |    38 |
-| **UPA_small_7.rmp**   |        99 |         177 |   0.512 |         30 |    69 |
-| **UPA_small_8.rmp**   |       100 |         173 |   0.249 |         50 |    50 |
+| **UPA_small_01.rmp**   |        46 |          41 |   0.282 |         25 |    16 |
+| **UPA_small_02.rmp**   |        50 |          47 |   0.458 |         25 |    22 |
+| **UPA_small_03.rmp**   |        45 |          89 |   0.310 |         25 |    20 |
+| **UPA_small_04.rmp**   |        49 |          78 |   0.457 |         25 |    24 |
+| **UPA_small_05.rmp**   |        95 |          90 |   0.153 |         50 |    40 |
+| **UPA_small_06.rmp**   |       100 |          88 |   0.241 |         50 |    38 |
+| **UPA_small_07.rmp**   |        99 |         177 |   0.512 |         30 |    69 |
+| **UPA_small_08.rmp**   |       100 |         173 |   0.249 |         50 |    50 |
 
 
 ***
@@ -38,12 +38,12 @@ Table 3 presents the current best solutions of each benchmark found for the Basi
 
 | Benchmarks            | Role Bound | Best Solution found |    
 | --------------------- |:----------:|:-------------------:|
-| **UPA_small_1.rmp**   |         25 |                  24 |
-| **UPA_small_2.rmp**   |         25 |                  29 |
-| **UPA_small_3.rmp**   |         25 |                  31 |
-| **UPA_small_4.rmp**   |         25 |                  34 |
-| **UPA_small_5.rmp**   |         50 |                  51 |
-| **UPA_small_6.rmp**   |         50 |                  63 |
-| **UPA_small_7.rmp**   |         30 |                  84 |
-| **UPA_small_8.rmp**   |         50 |                  65 |
+| **UPA_small_01.rmp**   |         25 |                  24 |
+| **UPA_small_02.rmp**   |         25 |                  29 |
+| **UPA_small_03.rmp**   |         25 |                  31 |
+| **UPA_small_04.rmp**   |         25 |                  34 |
+| **UPA_small_05.rmp**   |         50 |                  51 |
+| **UPA_small_06.rmp**   |         50 |                  63 |
+| **UPA_small_07.rmp**   |         30 |                  84 |
+| **UPA_small_08.rmp**   |         50 |                  65 |
 
