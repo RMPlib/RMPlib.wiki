@@ -34,7 +34,8 @@ To evaluate the created Benchmark instances, four Pre-Processing steps, in which
 
 ***
 ### Best Solutions found
-Table 3 presents the current best solutions of each benchmark found for the Basic Role Mining Problem. It is continuously updated, whenever new best solutions are reported:
+Table 3 presents the current best solutions of each benchmark found for the Basic Role Mining Problem.   
+It is continuously updated, whenever new best solutions are reported:
 
 | Benchmarks            | Role Bound | Best Solution found |    
 | --------------------- |:----------:|:-------------------:|
