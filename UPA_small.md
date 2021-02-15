@@ -48,3 +48,4 @@ It is continuously updated, whenever new best solutions are reported:
 | **UPA_small_07.rmp**   |         30 |                  84 |
 | **UPA_small_08.rmp**   |         50 |                  65 |
 
+***
