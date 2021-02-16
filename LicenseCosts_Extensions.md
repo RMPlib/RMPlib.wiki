@@ -6,6 +6,9 @@ This Table gives an overview of the different prices for each license costs cate
 | ------------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
 | **Prices**                      |          0 |         50 |         50 |         50 |         50 |
  
+
+***
+
 The next Table shows the distribution of permissions regarding the different license coss categories for each Lic-extension file. At this, each column contains the number of permissions assigned to the corresponding licence costs category _LC_. 
 
 | Benchmarks                      |         LC0|         LC1|         LC2|         LC3|          L4|  
@@ -31,14 +34,12 @@ The next Table shows the distribution of permissions regarding the different lic
 
 ***
 
+
+
+In the following, for each Lic-extension file, the matching _UPA_x_ and _Dept_ benchmark instances are listed. Furthermore, the original user to licence costs category distribution (users per category) as well as the costs for the initial user-permission assignment ist listed.
 #Lic_50
 
 ### Lic_50_lic
-
-| Benchmarks                      |         LC0|         LC1|         LC2|         LC3|          L4|  
-| ------------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
-| **Prices**                      |         50 |         50 |         50 |         50 |         50 |
-| **Permissions** |         50 |         50 |         50 |         50 |         50 |
 
 
 | Benchmarks                      |         LC0|         LC1|         LC2|         LC3|          L4| License Costs for initial UPA |  
