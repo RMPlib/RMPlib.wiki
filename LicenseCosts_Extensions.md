@@ -9,7 +9,7 @@
 | Benchmarks                      |         LC0|         LC1|         LC2|         LC3|          L4|  
 | ------------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
 | **Prices**                      |         50 |         50 |         50 |         50 |         50 |
-| **Distribution of Permissions** |         50 |         50 |         50 |         50 |         50 |
+| **Permissions** |         50 |         50 |         50 |         50 |         50 |
 
 
 | Benchmarks                      |         LC0|         LC1|         LC2|         LC3|          L4| License Costs for initial UPA |  
