@@ -50,12 +50,6 @@ In the following, for each Lic-extension file, the matching _UPA_x_ and _Dept_ b
 
 ### Lic_50_2.lic
 
-| Benchmarks                      |         LC0|         LC1|         LC2|         LC3|          L4|  
-| ------------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
-| **Prices**                      |         50 |         50 |         50 |         50 |         50 |
-| **Distribution of Permissions** |         50 |         50 |         50 |         50 |         50 |
-
-
 | Benchmarks                      |         LC0|         LC1|         LC2|         LC3|          L4| License Costs for initial UPA |  
 | ------------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|:-----------------------------:|
 | **UPA_small_01.rmp**            |         50 |         50 |         50 |         50 |         50 |                               |
