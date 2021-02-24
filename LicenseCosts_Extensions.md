@@ -30,19 +30,14 @@ Number of License Costs Categories: 5
 | **#Permissions**            |         20 |         20 |          5 |          3 |          2 |
 
 
-**Distribution of Users wrt. License Costs Categories:**
+**Distribution of Users wrt. License Costs Categories and License Costs:**
 
-| Benchmark Instance                 |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |
-| ---------------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
-| **#Users in PLAIN_small_01.rmp**   |          2 |          5 |          4 |         25 |         14 |
-| **#Users in PLAIN_small_02.rmp**   |          0 |          3 |          7 |         10 |         30 |
+| Benchmark Instance                 |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |     License Costs|
+| ---------------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|:----------------:|
+| **#Users in PLAIN_small_01.rmp**   |          2 |          5 |          4 |         25 |         14 |          173,200 | 
+| **#Users in PLAIN_small_02.rmp**   |          0 |          3 |          7 |         10 |         30 |          225,800 |   
 
-**Compatible Benchmark Instances and License Costs of corresponding UPA:**
 
-| Benchmark Instance                    |     License Costs|    
-| ------------------------------------- |:----------------:|
-| **#Users in PLAIN_small_01.rmp**      |          173,200 |   
-| **#Users in PLAIN_small_02.rmp**      |          225,800 |   
 
 
 ***
