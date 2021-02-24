@@ -15,19 +15,19 @@ Number of Severeness Classes: 5
 
 | Severeness Class      |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |  
 | --------------------- |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|
-|  _Noncritical_        |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |
-|  _Low_                |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |
-|  _Medium_             |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |
-|  _Severe_             |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |
-|  _Very Severe_        |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |
+|  _Noncritical_        |   0   |   2   |   2   |   0   |   0   |   0   |   0   |   0   |   0   |    0   |
+|  _Low_                |   0   |   2   |   2   |   2   |   2   |   4   |   2   |   2   |   0   |    0   |
+|  _Medium_             |   0   |   4   |   2   |   2   |   4   |   8   |   6   |   2   |   0   |    0   |
+|  _Severe_             |   2   |   2   |   2   |   4   |   8   |  12   |   8   |   4   |   0   |    0   |
+|  _Very Severe_        |   0   |   2   |   0   |   0   |   2   |   4   |   2   |   0   |   0   |    0   |
    
    
 **Compatible Benchmark Instances and Compliance Score of corresponding UPA:**
 
 | Benchmark Instance        |  Compliance Score   |
 | ------------------------- |:-------------------:|
-|  **PLAIN_small_01.rmp**   |                  1  |
-|  **PLAIN_small_02.rmp**   |                  1  |
+|  **PLAIN_small_01.rmp**   |                689  |
+|  **PLAIN_small_02.rmp**   |              1,785  |
 
 
 ***
