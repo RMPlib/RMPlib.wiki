@@ -12,14 +12,16 @@ This Table gives an overview of the different prices for each license costs cate
 Description of all Compliance extension files.
 Example CMPL_50_v1.cmpl (others will be added later).
 
-###CMPL_50_v1.cmpl
+***
 
-Compatible Benchmark Instances: PLAIN_small_01.rmp, PLAIN_small_02.rmp
+### CMPL_50_v1.cmpl
 
-Number of Permissions: 50
+Compatible Benchmark Instances: PLAIN_small_01.rmp, PLAIN_small_02.rmp   
+
+Number of Permissions: 50   
 Number of License Costs Categories: 5
 
-**Distribution of Permissions wrt. License Costs Categories:
+**Distribution of Permissions wrt. License Costs Categories:**
 
 
 | License Costs Extension     |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |
@@ -27,7 +29,7 @@ Number of License Costs Categories: 5
 | **#Permissions**            |         50 |         50 |         50 |         50 |         50 |
 
 
-**Distribution of Users wrt. License Costs Categories:
+**Distribution of Users wrt. License Costs Categories:**
 
 | Benchmark Instance          |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |
 | --------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
