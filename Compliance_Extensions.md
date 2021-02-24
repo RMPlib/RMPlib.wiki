@@ -4,9 +4,9 @@ Example CMPL_50_v1.cmpl (others will be added later).
 ***
 ### CMPL_50_v1.cmpl
 
-Number of SoD-Conflicts: 100
-Number of Permissions: 50
-Number of Severeness Classes: 5
+Number of SoD-Conflicts: 100   
+Number of Permissions: 50   
+Number of Severeness Classes: 5   
 
 **Distribution of SoD-conflicts:**   
 
