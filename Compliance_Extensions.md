@@ -22,7 +22,7 @@ Number of Severeness Classes: 5
 |  _Very Severe_        |   0   |   1   |   0   |   0   |   1   |   2   |   1   |   0   |   0   |    0   |
    
    
-**Compatible Benchmark Instances and Compliance Score of corresponding UPA:**
+**Compatible Benchmark Instances and Compliance Score of corresponding _UPA_ matrix:**
 
 | Benchmark Instance        |  Compliance Score   |
 | ------------------------- |:-------------------:|
