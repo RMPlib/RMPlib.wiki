@@ -35,8 +35,8 @@ License Costs of corresponding _UPA_ matrix:**
 
 | Benchmark Instance                 |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |     License Costs|
 | ---------------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|:----------------:|
-| **#Users in PLAIN_small_01.rmp**   |          2 |          5 |          4 |         25 |         14 |          173,200 | 
-| **#Users in PLAIN_small_02.rmp**   |          0 |          3 |          7 |         10 |         30 |          225,800 |   
+| **PLAIN_small_01.rmp**   |          2 |          5 |          4 |         25 |         14 |          173,200 | 
+| **PLAIN_small_02.rmp**   |          0 |          3 |          7 |         10 |         30 |          225,800 |   
 
 
 
