@@ -4,7 +4,7 @@ Example CMPL_50_v1.cmpl (others will be added later).
 ***
 ### CMPL_50_v1.cmpl
 
-Compatible Benchmark Instances: _PLAIN_small_01.rmp_ , _PLAIN_small_02.rmp_
+Compatible Benchmark Instances: _PLAIN_small_01.rmp_, _PLAIN_small_02.rmp_
 
 Number of SoD-Conflicts: 50   
 Number of Permissions: 50    
