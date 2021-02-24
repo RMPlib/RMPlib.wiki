@@ -14,9 +14,9 @@ Example CMPL_50_v1.cmpl (others will be added later).
 
 ***
 
-### CMPL_50_v1.cmpl
+### LIC_50_1.lic
 
-Compatible Benchmark Instances: PLAIN_small_01.rmp, PLAIN_small_02.rmp   
+Compatible Benchmark Instances: _PLAIN_small_01.rmp_, _PLAIN_small_02.rmp_   
 
 Number of Permissions: 50   
 Number of License Costs Categories: 5
