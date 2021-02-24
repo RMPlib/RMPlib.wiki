@@ -22,7 +22,7 @@ Number of Severeness Classes: 5
 |  _Very Severe_        |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |
    
    
-**Compatible benchmark instances and Compliance Score value of corresponding UPA:**
+**Compatible Benchmark Instances and Compliance Score of corresponding UPA:**
 
 | Benchmark Instance        |  Compliance Score   |
 | ------------------------- |:-------------------:|
