@@ -4,9 +4,10 @@ Example CMPL_50_v1.cmpl (others will be added later).
 ***
 ### CMPL_50_v1.cmpl
 
-Compatible benchmark instances:
-- PLAIN_small_01.rmp
-- PLAIN_small_01.rmp
+
+|  **PLAIN_small_01.rmp**   |                  1  |
+|  **PLAIN_small_02.rmp**   |                  1  |
+
 
 **Distribution of SoD-conflicts:**   
 
@@ -18,10 +19,16 @@ Compatible benchmark instances:
 |  _Severe_             |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |
 |  _Very Severe_        |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |
 
-**Compliance Score of original UPA matrices of campatible benchmark instances:**   
+**Compatible benchmark instances and Compliance Score value of corresponding UPA:**
 
-| Benchmark Instance    |  Compliance Score   |
-| --------------------- |:-------------------:|
-|  _Noncritical_        |                  1  |
-|  _Low_                |                  1  |
+| Benchmark Instance        |  Compliance Score   |
+| ------------------------- |:-------------------:|
+|  **PLAIN_small_01.rmp**   |                  1  |
+|  **PLAIN_small_02.rmp**   |                  1  |
+
+
+
+
+
+
 
