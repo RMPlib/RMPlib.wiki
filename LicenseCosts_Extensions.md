@@ -21,27 +21,28 @@ Compatible Benchmark Instances: PLAIN_small_01.rmp, PLAIN_small_02.rmp
 Number of Permissions: 50   
 Number of License Costs Categories: 5
 
-**Distribution of Permissions wrt. License Costs Categories:**
+**Prices and Distribution of Permissions wrt. License Costs Categories:**
 
 
 | License Costs Extension     |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |
 | --------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
-| **#Permissions**            |         50 |         50 |         50 |         50 |         50 |
+| **Price**                   |          0 |        400 |      1,800 |      3,200 |      6,000 |
+| **#Permissions**            |         20 |         20 |          5 |          3 |          2 |
 
 
 **Distribution of Users wrt. License Costs Categories:**
 
-| Benchmark Instance          |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |
-| --------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
-| **#Users in PLAIN_small_01.rmp**      |         50 |         50 |         50 |         50 |         50 |
-| **#Users in PLAIN_small_02.rmp**      |         50 |         50 |         50 |         50 |         50 |
+| Benchmark Instance                 |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |
+| ---------------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
+| **#Users in PLAIN_small_01.rmp**   |          2 |          5 |          4 |         25 |         14 |
+| **#Users in PLAIN_small_02.rmp**   |          0 |          3 |          7 |         10 |         30 |
 
 **Compatible Benchmark Instances and License Costs of corresponding UPA:**
 
 | Benchmark Instance                    |     License Costs|    
 | ------------------------------------- |:----------------:|
-| **#Users in PLAIN_small_01.rmp**      |               50 |   
-| **#Users in PLAIN_small_02.rmp**      |               50 |   
+| **#Users in PLAIN_small_01.rmp**      |          173,200 |   
+| **#Users in PLAIN_small_02.rmp**      |          225,800 |   
 
 
 ***
