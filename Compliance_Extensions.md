@@ -8,8 +8,8 @@ Compatible benchmark instances:
 - PLAIN_small_01.rmp
 - PLAIN_small_01.rmp
 
-**Distribution of SoD-conflicts:**
+**Distribution of SoD-conflicts:**   
 Test  
 
-**Compliance Score of original UPA matrices of campatible benchmark instances:**
+**Compliance Score of original UPA matrices of campatible benchmark instances:**   
 Test ++   
