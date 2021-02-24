@@ -30,7 +30,7 @@ Number of License Costs Categories: 5
 | **#Permissions**            |         20 |         20 |          5 |          3 |          2 |
 
 
-**Compatible Benchmark Instances and Distribution of Users wrt. License Categories and    
+**Compatible Benchmark Instances and Distribution of Users wrt. License Categories as well as  
 License Costs of corresponding _UPA_ matrix:**
 
 | Benchmark Instance       |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |     License Costs|
