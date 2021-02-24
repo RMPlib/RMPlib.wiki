@@ -9,7 +9,19 @@ Compatible benchmark instances:
 - PLAIN_small_01.rmp
 
 **Distribution of SoD-conflicts:**   
-Test  
+
+| Severeness Class      |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |  
+| --------------------- |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|
+|  _Noncritical_        |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |
+|  _Low_                |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |
+|  _Medium_             |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |
+|  _Severe_             |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |
+|  _Very Severe_        |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |
 
 **Compliance Score of original UPA matrices of campatible benchmark instances:**   
-Test ++   
+
+| Benchmark Instance    |  Compliance Score   |
+| --------------------- |:-------------------:|
+|  _Noncritical_        |                  1  |
+|  _Low_                |                  1  |
+
