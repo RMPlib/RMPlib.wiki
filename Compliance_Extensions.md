@@ -4,10 +4,9 @@ Example CMPL_50_v1.cmpl (others will be added later).
 ***
 ### CMPL_50_v1.cmpl
 
-
-|  **PLAIN_small_01.rmp**   |                  1  |
-|  **PLAIN_small_02.rmp**   |                  1  |
-
+Number of SoD-Conflicts: 100
+Number of Permissions: 50
+Number of Severeness Classes: 5
 
 **Distribution of SoD-conflicts:**   
 
