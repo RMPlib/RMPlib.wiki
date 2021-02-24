@@ -36,7 +36,7 @@ Number of License Costs Categories: 5
 | **#Users in PLAIN_small_01.rmp**      |         50 |         50 |         50 |         50 |         50 |
 | **#Users in PLAIN_small_02.rmp**      |         50 |         50 |         50 |         50 |         50 |
 
-**License Costs of compatible Benchmark Instances:**
+**Compatible Benchmark Instances and License Costs of corresponding UPA:**
 
 | Benchmark Instance                    |     License Costs|    
 | ------------------------------------- |:----------------:|
