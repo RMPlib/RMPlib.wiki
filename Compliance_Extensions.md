@@ -567,7 +567,7 @@ Number of Severeness Classes: 5
 ***
 
 
-### CMPL_20000_1.cmpl
+### CMPL_20000_2.cmpl
 
 Compatible Benchmark Instances: _COMP.04.1.rmp_, _COMP.04.2.rmp_, _COMP.04.3.rmp_, _COMP.04.4.rmp_
 
@@ -580,21 +580,21 @@ Number of Severeness Classes: 5
 
 | Severeness Class      |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |  
 | --------------------- |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|
-|  _Non-critical_        |   0   |   20   |   12   |   4   |   4   |   0   |   0   |   0   |   0   |    0   |
-|  _Low_                |   0   |   16   |   32   |   16   |   36   |   40   |   20   |   16   |   12   |    4   |
-|  _Medium_             |   4   |   40   |   24   |   20   |   48   |   108   |   64   |   20   |   8   |    0   |
-|  _Severe_             |   16   |   20   |   16   |   40   |   108   |   140   |   108   |   44   |   12   |    0   |
-|  _Very Severe_        |   4   |   16   |   8   |   4   |   32   |   40   |   20   |   4   |   0   |    0   |
+|  _Non-critical_        |   24   |   24   |   24   |   24   |   24   |   24   |   24   |   24   |   24   |    24   |
+|  _Low_                |   24   |   24   |   24   |   24   |   24   |   24   |   24   |   24   |   24   |    24   |
+|  _Medium_             |   24   |   24   |   24   |   24   |   24   |   24   |   24   |   24   |   24   |    24   |
+|  _Severe_             |   24   |   24   |   24   |   24   |   24   |   24   |   24   |   24   |   24   |    24   |
+|  _Very Severe_        |   24   |   24   |   24   |   24   |   24   |   24   |   24   |   24   |   24   |    24   |
 
 
 **Compatible Benchmark Instances and Compliance Score of corresponding _UPA_ matrix:**
 
 | Benchmark Instance        |  Compliance Score   |
 | ------------------------- |:-------------------:|
-|  **COMP.04.1.rmp**   |                9233  |
-|  **COMP.04.2.rmp**   |                8767  |
-|  **COMP.04.3.rmp**   |                11480  |
-|  **COMP.04.4.rmp**   |                13312  |
+|  **COMP.04.1.rmp**   |                29179  |
+|  **COMP.04.2.rmp**   |                30215  |
+|  **COMP.04.3.rmp**   |                39943  |
+|  **COMP.04.4.rmp**   |                48640  |
 
 
 ***
