@@ -1,8 +1,8 @@
 Description of all Compliance extension files.  
 Example CMPL_50_v1.cmpl (others will be added later).
 
-***
-### CMPL_50_1.cmpl
+**
+## CMPL_50_1.cmpl
 
 Compatible Benchmark Instances: _PLAIN_small_01.rmp_, _PLAIN_small_02.rmp_
 
