@@ -2,7 +2,7 @@ Description of all Compliance extension files.
 Example CMPL_50_v1.cmpl (others will be added later).
 
 ***
- CMPL_50_1.cmpl
+### CMPL_50_1.cmpl
 
 Compatible Benchmark Instances: _PLAIN_small_01.rmp_, _PLAIN_small_02.rmp_
 
@@ -11,7 +11,7 @@ Number of Permissions: 50
 Number of Severeness Classes: 5   
 
   
-**Distribution of Length of SoD-Conflicts:**   
+*Distribution of Length of SoD-Conflicts:*   
 
 | Severeness Class      |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |  
 | --------------------- |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|
