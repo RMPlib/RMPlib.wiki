@@ -254,3 +254,111 @@ Number of Severeness Classes: 5
 
 
 ***
+
+
+### CMPL_1000_1.cmpl
+
+Compatible Benchmark Instances: _PLAIN_medium_04.rmp_, _PLAIN_medium_05.rmp_, _PLAIN_medium_06.rmp_, _PLAIN_large_01.rmp_, _PLAIN_large_02.rmp_, _PLAIN_large_03.rmp_
+
+Number of SoD-Conflicts: 300   
+Number of Permissions: 1000    
+Number of Severeness Classes: 5
+
+
+**Distribution of Length of SoD-Conflicts:** 
+
+| Severeness Class      |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |  
+| --------------------- |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|
+|  _Non-critical_        |   0   |   6   |   6   |   0   |   0   |   0   |   0   |   0   |   0   |    0   |
+|  _Low_                |   0   |   6   |   6   |   6   |   6   |   12   |   6   |   6   |   0   |    0   |
+|  _Medium_             |   0   |   12   |   6   |   6   |   12   |   24   |   18   |   6   |   0   |    0   |
+|  _Severe_             |   6   |   6   |   6   |   12   |   24   |   36   |   24   |   12   |   0   |    0   |
+|  _Very Severe_        |   0   |   6   |   0   |   0   |   6   |   12   |   6   |   0   |   0   |    0   |
+
+
+**Compatible Benchmark Instances and Compliance Score of corresponding _UPA_ matrix:**
+
+| Benchmark Instance        |  Compliance Score   |
+| ------------------------- |:-------------------:|
+|  **PLAIN_medium_04.rmp**   |                2257  |
+|  **PLAIN_medium_05.rmp**   |                3688  |
+|  **PLAIN_medium_06.rmp**   |                3265  |
+|  **PLAIN_large_01.rmp**   |                5821  |
+|  **PLAIN_large_02.rmp**   |                3547  |
+|  **PLAIN_large_03.rmp**   |                839  |
+
+
+
+***
+
+
+### CMPL_1000_2.cmpl
+
+Compatible Benchmark Instances: _PLAIN_medium_04.rmp_, _PLAIN_medium_05.rmp_, _PLAIN_medium_06.rmp_, _PLAIN_large_01.rmp_, _PLAIN_large_02.rmp_, _PLAIN_large_03.rmp_
+
+Number of SoD-Conflicts: 300   
+Number of Permissions: 1000    
+Number of Severeness Classes: 5
+
+
+**Distribution of Length of SoD-Conflicts:** 
+
+| Severeness Class      |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |  
+| --------------------- |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|
+|  _Non-critical_        |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |    6   |
+|  _Low_                |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |    6   |
+|  _Medium_             |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |    6   |
+|  _Severe_             |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |    6   |
+|  _Very Severe_        |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |    6   |
+
+
+**Compatible Benchmark Instances and Compliance Score of corresponding _UPA_ matrix:**
+
+| Benchmark Instance        |  Compliance Score   |
+| ------------------------- |:-------------------:|
+|  **PLAIN_medium_04.rmp**   |                6664  |
+|  **PLAIN_medium_05.rmp**   |                10914  |
+|  **PLAIN_medium_06.rmp**   |                10396  |
+|  **PLAIN_large_01.rmp**   |                13209  |
+|  **PLAIN_large_02.rmp**   |                8972  |
+|  **PLAIN_large_03.rmp**   |                5183  |
+
+
+
+***
+
+
+### CMPL_1000_2.cmpl
+
+Compatible Benchmark Instances: _PLAIN_medium_04.rmp_, _PLAIN_medium_05.rmp_, _PLAIN_medium_06.rmp_, _PLAIN_large_01.rmp_, _PLAIN_large_02.rmp_, _PLAIN_large_03.rmp_
+
+Number of SoD-Conflicts: 300   
+Number of Permissions: 1000    
+Number of Severeness Classes: 5
+
+
+**Distribution of Length of SoD-Conflicts:** 
+
+| Severeness Class      |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |  
+| --------------------- |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|
+|  _Non-critical_        |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |    6   |
+|  _Low_                |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |    6   |
+|  _Medium_             |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |    6   |
+|  _Severe_             |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |    6   |
+|  _Very Severe_        |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |   6   |    6   |
+
+
+**Compatible Benchmark Instances and Compliance Score of corresponding _UPA_ matrix:**
+
+| Benchmark Instance        |  Compliance Score   |
+| ------------------------- |:-------------------:|
+|  **PLAIN_medium_04.rmp**   |                6664  |
+|  **PLAIN_medium_05.rmp**   |                10914  |
+|  **PLAIN_medium_06.rmp**   |                10396  |
+|  **PLAIN_large_01.rmp**   |                13209  |
+|  **PLAIN_large_02.rmp**   |                8972  |
+|  **PLAIN_large_03.rmp**   |                5183  |
+
+
+
+***
