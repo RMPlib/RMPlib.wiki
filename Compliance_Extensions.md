@@ -11,7 +11,7 @@ Number of Permissions: 50
 Number of Severeness Classes: 5   
 
   
-*Distribution of Length of SoD-Conflicts:*   
+**Distribution of Length of SoD-Conflicts:**   
 
 | Severeness Class      |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |  
 | --------------------- |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|
