@@ -1,5 +1,4 @@
 Description of all Compliance extension files.  
-Example CMPL_50_v1.cmpl (others will be added later).
 
 ***
 ### CMPL_50_1.cmpl
@@ -57,6 +56,71 @@ Number of Severeness Classes: 5
 | ------------------------- |:-------------------:|
 |  **PLAIN_small_01.rmp**   |                593  |
 |  **PLAIN_small_02.rmp**   |                1729  |
+
+
+***
+
+### CMPL_100_1.cmpl
+
+Compatible Benchmark Instances: _PLAIN_small_03.rmp_, _PLAIN_small_04.rmp_, _PLAIN_small_05.rmp_, _PLAIN_small_06.rmp_
+
+Number of SoD-Conflicts: 50   
+Number of Permissions: 100    
+Number of Severeness Classes: 5
+
+
+**Distribution of Length of SoD-Conflicts:** 
+
+| Severeness Class      |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |  
+| --------------------- |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|
+|  _Non-critical_        |   0   |   1   |   1   |   0   |   0   |   0   |   0   |   0   |   0   |    0   |
+|  _Low_                |   0   |   1   |   1   |   1   |   1   |   2   |   1   |   1   |   0   |    0   |
+|  _Medium_             |   0   |   2   |   1   |   1   |   2   |   4   |   3   |   1   |   0   |    0   |
+|  _Severe_             |   1   |   1   |   1   |   2   |   4   |   6   |   4   |   2   |   0   |    0   |
+|  _Very Severe_        |   0   |   1   |   0   |   0   |   1   |   2   |   1   |   0   |   0   |    0   |
+
+
+**Compatible Benchmark Instances and Compliance Score of corresponding _UPA_ matrix:**
+
+| Benchmark Instance        |  Compliance Score   |
+| ------------------------- |:-------------------:|
+|  **PLAIN_small_03.rmp**   |                410  |
+|  **PLAIN_small_04.rmp**   |                545  |
+|  **PLAIN_small_05.rmp**   |                469  |
+|  **PLAIN_small_06.rmp**   |                511  |
+
+
+***
+
+
+### CMPL_100_2.cmpl
+
+Compatible Benchmark Instances: _PLAIN_small_03.rmp_, _PLAIN_small_04.rmp_, _PLAIN_small_05.rmp_, _PLAIN_small_06.rmp_
+
+Number of SoD-Conflicts: 50   
+Number of Permissions: 100    
+Number of Severeness Classes: 5
+
+
+**Distribution of Length of SoD-Conflicts:** 
+
+| Severeness Class      |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |   9   |   10   |  
+| --------------------- |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|
+|  _Non-critical_        |   1   |   1   |   1   |   1   |   1   |   1   |   1   |   1   |   1   |    1   |
+|  _Low_                |   1   |   1   |   1   |   1   |   1   |   1   |   1   |   1   |   1   |    1   |
+|  _Medium_             |   1   |   1   |   1   |   1   |   1   |   1   |   1   |   1   |   1   |    1   |
+|  _Severe_             |   1   |   1   |   1   |   1   |   1   |   1   |   1   |   1   |   1   |    1   |
+|  _Very Severe_        |   1   |   1   |   1   |   1   |   1   |   1   |   1   |   1   |   1   |    1   |
+
+
+**Compatible Benchmark Instances and Compliance Score of corresponding _UPA_ matrix:**
+
+| Benchmark Instance        |  Compliance Score   |
+| ------------------------- |:-------------------:|
+|  **PLAIN_small_03.rmp**   |                541  |
+|  **PLAIN_small_04.rmp**   |                491  |
+|  **PLAIN_small_05.rmp**   |                667  |
+|  **PLAIN_small_06.rmp**   |                1456  |
 
 
 ***
