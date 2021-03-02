@@ -7,9 +7,9 @@ Here you can find information on the different benchmark instances and extension
 [PLAIN Benchmark](PLAIN_Benchmark)   
 [COMP Benchmark](COMP_Benchmark)   
 [RW Benchmark](RW_Benchmark)   
-
-[Licence Costs Extensions](LicenseCosts_Extensions)   
+   
 [Compliance Extensions](Compliance_Extensions)    
+[Licence Costs Extensions](LicenseCosts_Extensions)
 
 [FAQs](FAQs) 
 
