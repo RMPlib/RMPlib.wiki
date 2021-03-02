@@ -1,7 +1,5 @@
 ### Welcome to the RMPlib wiki!
 
-![Test](https://github.com/RMPlib/RMPlib/tree/main/misc/Logo.png)
-
 Here you can find information on the different benchmark instances and extensions contained in the _RMPlib_. Please, click on [FAQs](FAQs) to get answers to frequently asked questions.
  
 [Introduction](Introduction)
