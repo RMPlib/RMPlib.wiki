@@ -8,7 +8,6 @@ Here you can find information on the different benchmark instances and extension
 [COMP Benchmark](COMP_Benchmark)   
 [RW Benchmark](RW_Benchmark)   
 
-[The Real World Benchmark Instances](RealWorld_Benchmarks)   
 [Licence Costs Extensions](LicenseCosts_Extensions)   
 [Compliance Extensions](Compliance_Extensions)    
 
