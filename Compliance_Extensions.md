@@ -8,7 +8,7 @@ Compatible Benchmark Instances: _PLAIN_small_01.rmp_, _PLAIN_small_02.rmp_
 Number of SoD-Conflicts: 50   
 Number of Permissions: 50    
 Number of Severeness Classes: 5   
-Test
+
   
 **Distribution of Length of SoD-Conflicts:**   
 
