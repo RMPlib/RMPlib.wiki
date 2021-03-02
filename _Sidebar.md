@@ -2,10 +2,12 @@
   
    
 
-[PLAIN Benchmark](PLAIN_Benchmark)
-   
-[COMP Benchmark](COMP_Benchmark)   
-[RW Benchmark](RW_Benchmark)   
+**[PLAIN Benchmark](PLAIN_Benchmark)**
+[- PLAIN_small Instances](PLAIN_small_Instances)     
+[- PLAIN_medium Instances](PLAIN_medium_Instances)      
+[- PLAIN_large Instances](PLAIN_large_Instances)    
+**[COMP Benchmark](COMP_Benchmark)**   
+**[RW Benchmark](RW_Benchmark)**   
 
 **[The RMP Benchmark Instances](RMP_Benchmarks):**  
 [- The UPA_small Instances](UPA_small)   
