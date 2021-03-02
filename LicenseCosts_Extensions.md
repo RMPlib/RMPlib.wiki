@@ -1,4 +1,4 @@
-# The License Costs Extensions
+# License Costs Extensions
 
 This Table gives an overview of the different prices for each license costs category. They represent a simplified version of SAP's license costs model and are assumed to be the same for all license extension files. The assignment of permissions to license categories allows for easy examination of the influence of the different price values without modifikation of the underlying permission to license costs category assignment structure.
 
