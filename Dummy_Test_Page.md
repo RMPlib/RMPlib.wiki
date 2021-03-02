@@ -1,3 +1,8 @@
+This page is for developers only to try out some wiki-related stuff.
+
+For example Tables in German:
+
+
 | Tabellen      | Sind          | Cool  |
 | ------------- |:-------------:| -----:|
 | Spalte 3 ist  | rechtsbündig  |  GRAD |
