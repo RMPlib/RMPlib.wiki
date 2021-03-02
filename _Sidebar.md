@@ -3,9 +3,9 @@
    
 
 **[PLAIN Benchmark](PLAIN_Benchmark)**    
-[- PLAIN_small Instances](PLAIN_small_Instances)     
-[- PLAIN_medium Instances](PLAIN_medium_Instances)      
-[- PLAIN_large Instances](PLAIN_large_Instances)    
+[- PLAIN_small Instances](PLAIN_small)     
+[- PLAIN_medium Instances](PLAIN_medium)      
+[- PLAIN_large Instances](PLAIN_large)    
 **[COMP Benchmark](COMP_Benchmark)**   
 **[RW Benchmark](RW_Benchmark)**   
 
