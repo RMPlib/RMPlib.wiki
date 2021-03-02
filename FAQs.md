@@ -22,8 +22,8 @@ The current best solutions are listed in the corresponding overview page of each
 
 ***
   
-**Q5: Is an optimal tour available for every problem instance?**    
-No. However, we are trying to obtain optimal results (at least for the smaller instances) by applying exact methods. For each instance the number of roles from which it was created and can thus be considered an upper bound to the minimum number of roles is given in the corresponding summary page.
+**Q5: Is an optimal solution available for every problem instance?**    
+No. However, we are trying to obtain optimal results (at least for the smaller instances) by applying exact methods. For each instance, the number of roles from which it was created is given on the corresponding summary page. This number can be considered an upper bound to the minimum number of roles.
 
 ***
 
