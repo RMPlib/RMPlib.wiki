@@ -9,6 +9,6 @@ Here you can find information on the different benchmark instances and extension
 [The Licence Costs Extensions](LicenseCosts_Extensions)   
 [The Compliance Extensions](Compliance_Extensions)    
 
-
-
 [FAQs](FAQs) 
+
+This work is currently undergoing a double-blind review process. Therefore all information linking to persons or organizations are currently removed.
