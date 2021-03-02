@@ -5,7 +5,7 @@
 [- PLAIN_medium Instances](PLAIN_medium)      
 [- PLAIN_large Instances](PLAIN_large)    
 **[COMP Benchmark](COMP_Benchmark)**   
-**[RW Benchmark](RW_Benchmark)** 
+**[RW Benchmark](RW_Benchmark)**    
 **[Benchmark Extensions](Benchmark_Extensions)**   
 [- Compliance Extensions](Compliance_Extensions)     
 [- Licence Costs Extensions](LicenseCosts_Extensions)     
