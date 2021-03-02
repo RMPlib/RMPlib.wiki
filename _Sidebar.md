@@ -6,6 +6,6 @@
 [- PLAIN_large Instances](PLAIN_large)    
 **[COMP Benchmark](COMP_Benchmark)**   
 **[RW Benchmark](RW_Benchmark)**   
-**[The Licence Costs Extensions](LicenseCosts_Extensions)**      
-**[The Compliance Extensions](Compliance_Extensions)**     
+**[Licence Costs Extensions](LicenseCosts_Extensions)**      
+**[Compliance Extensions](Compliance_Extensions)**     
 **[FAQs](FAQs)**
