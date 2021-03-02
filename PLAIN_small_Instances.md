@@ -48,7 +48,7 @@ It is continuously updated, whenever new best solutions are reported:
 | **PLAIN_small_07.rmp** |         30 |    84 |
 | **PLAIN_small_08.rmp** |         50 |    65 |
 
-*best solution quality found so far
+*Minimum number of roles (best solution quality found so far).
 
 
 
