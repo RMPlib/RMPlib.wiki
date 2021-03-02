@@ -3,3 +3,10 @@ So far, most benchmark instances of the _RMPlib_ are based on the binary matrix 
 [PLAIN_small Instances](PLAIN_small)   
 [PLAIN_medium Instances](PLAIN_medium)   
 [PLAIN_large Instances](PLAIN_large) 
+
+
+***
+
+This work is currently undergoing a double-blind review process. Therefore, all information linking to persons or organizations are anonymized at present, but will be updated at the end of the review process.
+
+***
