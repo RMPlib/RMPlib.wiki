@@ -254,6 +254,39 @@ Number of License Costs Categories: 5
 
 ***
 
+### LIC_1000_1.lic
+
+Compatible Benchmark Instances: _PLAIN_medium_04.rmp_, _PLAIN_medium_05.rmp_, _PLAIN_medium_06.rmp_, _PLAIN_large_01.rmp_, _PLAIN_large_02.rmp_, _PLAIN_large_03.rmp_
+
+Number of Permissions: 1000   
+Number of License Costs Categories: 5
+
+**Prices and Distribution of Permissions wrt. License Categories:**
+
+
+| License Costs Extension     |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |
+| --------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
+| **Price**                   |          0 |        400 |      1,800 |      3,200 |      6,000 |
+| **#Permissions**            |        950 |         30 |         10 |          5 |          5 |
+
+
+**Compatible Benchmark Instances and Distribution of Users wrt. License Categories as well as License Costs of corresponding _UPA_ matrix:**
+
+| Benchmark Instance       |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |     License Costs|
+| ------------------------ |:----------:|:----------:|:----------:|:----------:|:----------:|:----------------:|
+| **PLAIN_medium_04.rmp**  |         58 |        106 |        138 |        105 |         93 |        1,184,800 | 
+| **PLAIN_medium_05.rmp**  |         30 |         68 |        110 |        139 |        153 |        1,588,000 |  
+| **PLAIN_medium_06.rmp**  |          2 |         39 |         87 |         69 |        303 |        2,211,000 | 
+| **PLAIN_large_01.rmp**   |         73 |        224 |        183 |        148 |        372 |        3,124,600 |  
+| **PLAIN_large_02.rmp**   |        149 |        383 |        198 |         88 |        182 |        1,883,200 |
+| **PLAIN_large_03.rmp**   |        369 |        320 |        161 |         51 |         99 |        1,175,000 |
+
+
+
+
+
+***
+
 
 This work is currently undergoing a double-blind review process. Therefore, all information linking to persons or organizations are anonymized at present, but will be updated at the end of the review process.
 
