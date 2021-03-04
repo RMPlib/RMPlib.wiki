@@ -287,6 +287,232 @@ Number of License Costs Categories: 5
 
 ***
 
+### LIC_1000_2.lic
+
+Compatible Benchmark Instances: _PLAIN_medium_04.rmp_, _PLAIN_medium_05.rmp_, _PLAIN_medium_06.rmp_, _PLAIN_large_01.rmp_, _PLAIN_large_02.rmp_, _PLAIN_large_03.rmp_
+
+Number of Permissions: 1000   
+Number of License Costs Categories: 5
+
+**Prices and Distribution of Permissions wrt. License Categories:**
+
+
+| License Costs Extension     |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |
+| --------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
+| **Price**                   |          0 |        400 |      1,800 |      3,200 |      6,000 |
+| **#Permissions**            |        800 |        150 |         20 |         20 |         10 |
+
+
+**Compatible Benchmark Instances and Distribution of Users wrt. License Categories as well as License Costs of corresponding _UPA_ matrix:**
+
+| Benchmark Instance       |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |     License Costs|
+| ------------------------ |:----------:|:----------:|:----------:|:----------:|:----------:|:----------------:|
+| **PLAIN_medium_04.rmp**  |          1 |         70 |         42 |        186 |        201 |        1,904,800 | 
+| **PLAIN_medium_05.rmp**  |          2 |         21 |         21 |        132 |        324 |        2,412,600 |  
+| **PLAIN_medium_06.rmp**  |          0 |         12 |         33 |        132 |        323 |        2,424,600 | 
+| **PLAIN_large_01.rmp**   |          4 |         56 |         79 |        404 |        457 |        4,199,400 |  
+| **PLAIN_large_02.rmp**   |          6 |        128 |        123 |        379 |        364 |        3,669,400 |
+| **PLAIN_large_03.rmp**   |         38 |        303 |        220 |        262 |        177 |        2,417,600 |
+
+
+
+
+
+***
+
+### LIC_2000_1.lic
+
+Compatible Benchmark Instances: _COMP_01.1.rmp_, _COMP_01.2.rmp_, _COMP_01.3.rmp_, _COMP_01.4.rmp_
+
+Number of Permissions: 2000   
+Number of License Costs Categories: 5
+
+**Prices and Distribution of Permissions wrt. License Categories:**
+
+
+| License Costs Extension     |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |
+| --------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
+| **Price**                   |          0 |        400 |      1,800 |      3,200 |      6,000 |
+| **#Permissions**            |       1800 |        150 |         30 |         15 |          5 |
+
+
+**Compatible Benchmark Instances and Distribution of Users wrt. License Categories as well as License Costs of corresponding _UPA_ matrix:**
+
+| Benchmark Instance       |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |     License Costs|
+| ------------------------ |:----------:|:----------:|:----------:|:----------:|:----------:|:----------------:|
+| **COMP_01.1.rmp**        |         42 |        283 |        248 |        287 |        140 |        2,318,000 | 
+| **COMP_01.2.rmp**        |         17 |        285 |        337 |        254 |        107 |        2,175,400 |  
+| **COMP_01.3.rmp**        |         31 |        346 |        314 |        276 |         33 |        1,784,800 | 
+| **COMP_01.4.rmp**        |         14 |        209 |        345 |        243 |        189 |        2,616,200 | 
+
+
+
+
+
+***
+
+### LIC_2000_2.lic
+
+Compatible Benchmark Instances: _COMP_01.1.rmp_, _COMP_01.2.rmp_, _COMP_01.3.rmp_, _COMP_01.4.rmp_
+
+Number of Permissions: 2000   
+Number of License Costs Categories: 5
+
+**Prices and Distribution of Permissions wrt. License Categories:**
+
+
+| License Costs Extension     |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |
+| --------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
+| **Price**                   |          0 |        400 |      1,800 |      3,200 |      6,000 |
+| **#Permissions**            |       1200 |        500 |        170 |         20 |         10 |
+
+
+**Compatible Benchmark Instances and Distribution of Users wrt. License Categories as well as License Costs of corresponding _UPA_ matrix:**
+
+| Benchmark Instance       |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |     License Costs|
+| ------------------------ |:----------:|:----------:|:----------:|:----------:|:----------:|:----------------:|
+| **COMP_01.1.rmp**        |          7 |         48 |        488 |        239 |        218 |        2,970,400 | 
+| **COMP_01.2.rmp**        |          2 |         29 |        503 |        300 |        166 |        2,873,000 |  
+| **COMP_01.3.rmp**        |          5 |         34 |        509 |        201 |        251 |        3,079,000 | 
+| **COMP_01.4.rmp**        |          1 |         19 |        392 |        300 |        288 |        3,401,200 | 
+
+
+
+
+
+***
+
+### LIC_5000_1.lic
+
+Compatible Benchmark Instances: _PLAIN_large_04.rmp_, _PLAIN_large_05.rmp_, _PLAIN_large_06.rmp_
+
+Number of Permissions: 5000   
+Number of License Costs Categories: 5
+
+**Prices and Distribution of Permissions wrt. License Categories:**
+
+
+| License Costs Extension     |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |
+| --------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
+| **Price**                   |          0 |        400 |      1,800 |      3,200 |      6,000 |
+| **#Permissions**            |       4800 |        150 |         35 |         10 |          5 |
+
+
+**Compatible Benchmark Instances and Distribution of Users wrt. License Categories as well as License Costs of corresponding _UPA_ matrix:**
+
+| Benchmark Instance       |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |     License Costs|
+| ------------------------ |:----------:|:----------:|:----------:|:----------:|:----------:|:----------------:|
+| **PLAIN_large_04.rmp**   |         76 |        352 |        360 |        145 |         67 |        1,654,800 |  
+| **PLAIN_large_05.rmp**   |         12 |        221 |        326 |        339 |        102 |        2,372,000 |
+| **PLAIN_large_06.rmp**   |        156 |        399 |        325 |         74 |         46 |        1,257,400 |
+
+
+
+
+
+***
+
+### LIC_5000_2.lic
+
+Compatible Benchmark Instances: _PLAIN_large_04.rmp_, _PLAIN_large_05.rmp_, _PLAIN_large_06.rmp_
+
+Number of Permissions: 5000   
+Number of License Costs Categories: 5
+
+**Prices and Distribution of Permissions wrt. License Categories:**
+
+
+| License Costs Extension     |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |
+| --------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
+| **Price**                   |          0 |        400 |      1,800 |      3,200 |      6,000 |
+| **#Permissions**            |      4,000 |        950 |         20 |         20 |         10 |
+
+
+**Compatible Benchmark Instances and Distribution of Users wrt. License Categories as well as License Costs of corresponding _UPA_ matrix:**
+
+| Benchmark Instance       |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |     License Costs|
+| ------------------------ |:----------:|:----------:|:----------:|:----------:|:----------:|:----------------:|
+| **PLAIN_large_04.rmp**   |          3 |        435 |        190 |        208 |        164 |        2,165,600 |  
+| **PLAIN_large_05.rmp**   |          0 |        353 |        202 |        316 |        129 |        2,290,000 |
+| **PLAIN_large_06.rmp**   |          3 |        568 |        131 |        189 |        109 |        1,721,800 |
+
+
+
+
+
+***
+
+### LIC_10000_1.lic
+
+Compatible Benchmark Instances: _COMP_02.1.rmp_, _COMP_02.2.rmp_, _COMP_02.3.rmp_, _COMP_02.4.rmp_, _COMP_03.1.rmp_, _COMP_03.2.rmp_, _COMP_03.3.rmp_, _COMP_03.4.rmp_
+
+Number of Permissions: 10000   
+Number of License Costs Categories: 5
+
+**Prices and Distribution of Permissions wrt. License Categories:**
+
+
+| License Costs Extension     |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |
+| --------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
+| **Price**                   |          0 |        400 |      1,800 |      3,200 |      6,000 |
+| **#Permissions**            |       9500 |        450 |         20 |         20 |         10 |
+
+
+**Compatible Benchmark Instances and Distribution of Users wrt. License Categories as well as License Costs of corresponding _UPA_ matrix:**
+
+| Benchmark Instance       |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |     License Costs|
+| ------------------------ |:----------:|:----------:|:----------:|:----------:|:----------:|:----------------:|
+| **COMP_02.1.rmp**        |       1389 |       2898 |        273 |        213 |        227 |        3,694,200 | 
+| **COMP_02.2.rmp**        |        914 |       3059 |        441 |        346 |        240 |        4,564,600 |  
+| **COMP_02.3.rmp**        |        868 |       3070 |        357 |        404 |        301 |        4,969,400 | 
+| **COMP_02.4.rmp**        |        468 |       3037 |        527 |        627 |        341 |        6,215,800 | 
+| **COMP_03.1.rmp**        |       2685 |       5822 |        464 |        612 |        417 |        7,624,400 | 
+| **COMP_03.2.rmp**        |       1402 |       6125 |        633 |       1319 |        521 |       10,936,200 |  
+| **COMP_03.3.rmp**        |       1299 |       6220 |       1062 |        902 |        517 |       10,388,000 | 
+| **COMP_03.4.rmp**        |        516 |       6039 |       1169 |       1113 |       1163 |       15,059,400 | 
+
+
+
+
+
+***
+
+### LIC_10000_2.lic
+
+Compatible Benchmark Instances: _COMP_02.1.rmp_, _COMP_02.2.rmp_, _COMP_02.3.rmp_, _COMP_02.4.rmp_, _COMP_03.1.rmp_, _COMP_03.2.rmp_, _COMP_03.3.rmp_, _COMP_03.4.rmp_
+
+Number of Permissions: 10000   
+Number of License Costs Categories: 5
+
+**Prices and Distribution of Permissions wrt. License Categories:**
+
+
+| License Costs Extension     |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |
+| --------------------------- |:----------:|:----------:|:----------:|:----------:|:----------:|
+| **Price**                   |          0 |        400 |      1,800 |      3,200 |      6,000 |
+| **#Permissions**            |       5000 |       4750 |        100 |        100 |         50 |
+
+
+**Compatible Benchmark Instances and Distribution of Users wrt. License Categories as well as License Costs of corresponding _UPA_ matrix:**
+
+| Benchmark Instance       |        LC0 |        LC1 |        LC2 |        LC3 |        LC4 |     License Costs|
+| ------------------------ |:----------:|:----------:|:----------:|:----------:|:----------:|:----------------:|
+| **COMP_02.1.rmp**        |         19 |       2438 |        841 |        997 |        705 |        9,909,400 | 
+| **COMP_02.2.rmp**        |          2 |       1815 |        838 |       1329 |       1016 |       12,583,200 |  
+| **COMP_02.3.rmp**        |         12 |       1697 |        892 |       1405 |        994 |       12,744,400 | 
+| **COMP_02.4.rmp**        |          2 |       1233 |        680 |       1683 |       1402 |       15,514,800 | 
+| **COMP_03.1.rmp**        |         53 |       4466 |       1313 |       2432 |       1736 |       22,348,200 | 
+| **COMP_03.2.rmp**        |          5 |       3128 |       1615 |       2878 |       2374 |       27,611,800 |  
+| **COMP_03.3.rmp**        |          7 |       2834 |       1701 |       3010 |       2448 |       28,515,400 | 
+| **COMP_03.4.rmp**        |          3 |       1608 |       1417 |       3628 |       3344 |       34,867,400 | 
+
+
+
+
+
+***
+
+
 
 This work is currently undergoing a double-blind review process. Therefore, all information linking to persons or organizations are anonymized at present, but will be updated at the end of the review process.
 
