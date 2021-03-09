@@ -7,3 +7,85 @@ See [PLAIN_small Instances](PLAIN_small) as example.
 This work is currently undergoing a double-blind review process. Therefore, all information linking to persons or organizations are anonymized at present, but will be updated at the end of the review process.
 
 ***
+
+### COMP_x instances
+
+The COMP_x Benchmark instances are created based on UA and PA matrices, that range from 1000 to 10000 users, 400 to 3500 roles and from 2000 to 20000 permissions. An overview on the specific instances, the underlying UA and PA densities and the actual density of the resulting UPA matrix are given in the following Table:
+
+| Benchmark Instance|   #Users  | #Permissions | #Roles  | #Departments | rho_UA |   rho_PA  | rho_UPA  |  
+| ----------------- |:---------:|:------------:|:-------:|:------------:|:------:|:---------:|:--------:|
+| **COMP_01.1.rmp** |      1000 |          2000 |    400 |      5       |  0.0   |    0.0    |   0.0246 |
+| **COMP_01.2.rmp** |      1000 |          2000 |    400 |      5       |  0.005 |    0.0    |   0.0303 |
+| **COMP_01.3.rmp** |      1000 |          2000 |    400 |      5       |  0.0   |    0.001  |   0.0285 |
+| **COMP_01.4.rmp** |      1000 |          2000 |    400 |      5       |  0.005 |    0.001  |   0.0351 |
+| **COMP_02.1.rmp** |      5000 |         10000 |   2000 |      7       |  0.0   |    0.0    |   0.0056 |
+| **COMP_02.2.rmp** |      5000 |         10000 |   2000 |      7       |  0.001 |    0.0    |   0.0067 |
+| **COMP_02.3.rmp** |      5000 |         10000 |   2000 |      7       |  0.0   |    0.0005 |   0.0082 |
+| **COMP_02.4.rmp** |      5000 |         10000 |   2000 |      7       |  0.001 |    0.0005 |   0.0099 |
+| **COMP_03.1.rmp** |     10000 |         10000 |   3000 |     10       |  0.0   |    0.0    |   0.0065 |
+| **COMP_03.2.rmp** |     10000 |         10000 |   3000 |     10       |  0.001 |    0.0    |   0.0081 |
+| **COMP_03.3.rmp** |     10000 |         10000 |   3000 |     10       |  0.0   |    0.0005 |   0.0105 |
+| **COMP_03.4.rmp** |     10000 |         10000 |   3000 |     10       |  0.001 |    0.0005 |   0.0133 |
+| **COMP_04.1.rmp** |     10000 |         20000 |   3500 |     10       |  0.5   |    0.0    |   0.0029 |
+| **COMP_04.2.rmp** |     10000 |         20000 |   3500 |     10       |  0.0005|    0.0    |   0.0033 |
+| **COMP_04.3.rmp** |     10000 |         20000 |   3500 |     10       |  0.5   |    0.0001 |   0.0036 |
+| **COMP_04.4.rmp** |     10000 |         20000 |   3500 |     10       |  0.0005|    0.0001 |   0.0042 |
+
+
+
+***
+
+### Results after Pre-Processing
+
+To evaluate the created benchmark instances, four pre-processing steps, in which redundant information is removed from the UPA matrix of the benchmark instance, are conducted to reduce the problem size. Subsequently, the optimization gap Delta, which denotes the difference between the minimum of the two trivial solutions of the Role Mining Problem (which equal the number of roles and the number of permissions after reduction) and the role bound (given by the underlying number of roles used for the creation of the benchmark instance, which serves as an natural upper bound to the minimum number of roles), is calculated. The results are presented in this Table:
+
+| Benchmark Instance     |     #Users| #Permissions | rho_UPA | Role Bound | Delta |    
+| ---------------------- |:---------:|:------------:|:-------:|:----------:|:-----:|
+|   **COMP_01.1.rmp**    |       991 |         1353 |  0.0332 |        400 |   591 |
+|   **COMP_01.2.rmp**    |       999 |         1353 |  0.0406 |        400 |   599 |
+|   **COMP_01.3.rmp**    |       991 |         1491 |  0.0359 |        400 |   591 |
+|   **COMP_01.4.rmp**    |       999 |         1491 |  0.0439 |        400 |   599 |
+|   **COMP_02.1.rmp**    |      4957 |         5804 |  0.0084 |       2000 |  2957 |
+|   **COMP_02.2.rmp**    |      4997 |         5804 |  0.0100 |       2000 |  2997 |
+|   **COMP_02.3.rmp**    |      4961 |         7801 |  0.0101 |       2000 |  2961 |
+|   **COMP_02.4.rmp**    |      4997 |         7801 |  0.0120 |       2000 |  2997 |
+|   **COMP_03.1.rmp**    |      9935 |         6827 |  0.0088 |       3000 |  3827 |
+|   **COMP_03.2.rmp**    |      9998 |         6827 |  0.0110 |       3000 |  3827 |
+|   **COMP_03.3.rmp**    |      9940 |         9110 |  0.0115 |       3000 |  6110 |
+|   **COMP_03.4.rmp**    |      9998 |         9110 |  0.0144 |       3000 |  6110 |
+|   **COMP_04.1.rmp**    |      9969 |         8790 |  0.0052 |       3500 |  5290 |
+|   **COMP_04.2.rmp**    |      9997 |         8790 |  0.0061 |       3500 |  5290 |
+|   **COMP_04.3.rmp**    |      9971 |        10844 |  0.0057 |       3500 |  6471 |
+|   **COMP_04.4.rmp**    |      9997 |        10844 |  0.0067 |       3500 |  6471 |
+
+
+***
+### Best Solutions found
+This Table presents the currently best known solution qualities for each benchmark for the Basic Role Mining Problem.   
+It is continuously updated, whenever new best solutions are reported:
+
+| Benchmark Instance     | Role Bound | Best* |    
+| ---------------------- |:----------:|:-----:|
+|   **COMP_01.1.rmp**    |          |         |
+|   **COMP_01.2.rmp**    |          |         |
+|   **COMP_01.3.rmp**    |          |         |
+|   **COMP_01.4.rmp**    |          |         |
+|   **COMP_02.1.rmp**    |          |         |
+|   **COMP_02.2.rmp**    |          |         |
+|   **COMP_02.3.rmp**    |          |         |
+|   **COMP_02.4.rmp**    |          |         |
+|   **COMP_03.1.rmp**    |          |         |
+|   **COMP_03.2.rmp**    |          |         |
+|   **COMP_03.3.rmp**    |          |         |
+|   **COMP_03.4.rmp**    |          |         |
+|   **COMP_04.1.rmp**    |          |         |
+|   **COMP_04.2.rmp**    |          |         |
+|   **COMP_04.3.rmp**    |          |         |
+|   **COMP_04.4.rmp**    |          |         |
+
+*Minimum number of roles (best solution quality found so far).
+
+
+
+
+***
