@@ -12,16 +12,14 @@ This work is currently undergoing a double-blind review process. Therefore, all 
 
 The PLAIN_medium Benchmark instances are created based on UA and PA matrices, that have 500 users and range from 150 to 250 roles and from 500 to 1000 permissions. An overview on the specific instances, the underlying UA and PA densities and the actual density of the resulting UPA matrix are given in the following Table:
 
-| Benchmark Instance     |     #Users| #Permissions | #Roles | rho_UA | rho_PA | rho_UPA |  
-| ---------------------- |:---------:|:------------:|:------:|:------:|:------:|:-------:|
-| **PLAIN_small_01.rmp** |        50 |           50 |     25 |    0.1 |    0.1 |   0.240 |
-| **PLAIN_small_02.rmp** |        50 |           50 |     25 |    0.2 |    0.1 |   0.433 |
-| **PLAIN_small_03.rmp** |        50 |          100 |     25 |    0.1 |    0.1 |   0.274 |
-| **PLAIN_small_04.rmp** |        50 |          100 |     25 |    0.2 |    0.1 |   0.386 |
-| **PLAIN_small_05.rmp** |       100 |          100 |     50 |   0.05 |   0.05 |   0.137 |
-| **PLAIN_small_06.rmp** |       100 |          100 |     50 |    0.1 |   0.05 |   0.216 |
-| **PLAIN_small_07.rmp** |       100 |          200 |     30 |    0.3 |    0.1 |   0.469 |
-| **PLAIN_small_08.rmp** |       100 |          200 |     50 |    0.1 |   0.05 |   0.221 |
+| Benchmark Instance     |      #Users| #Permissions | #Roles  |  rho_UA  | rho_PA | rho_UPA |  
+| ---------------------- |:----------:|:------------:|:-------:|:--------:|:------:|:-------:|
+| **PLAIN_medium_01.rmp** |       500 |          500 |     150 |    0.02  |   0.02 |   0.062 |
+| **PLAIN_medium_02.rmp** |       500 |          500 |     150 |    0.05  |   0.02 |   0.136 |
+| **PLAIN_medium_03.rmp** |       500 |          500 |     200 |    0.05  |   0.01 |   0.009 |
+| **PLAIN_medium_04.rmp** |       500 |         1000 |     200 |    0.025 |   0.01 |   0.048 |
+| **PLAIN_medium_05.rmp** |       500 |         1000 |     200 |    0.025 |   0.02 |   0.095 |
+| **PLAIN_medium_06.rmp** |       500 |         1000 |     250 |    0.04  |   0.01 |   0.096 |
 
 
 ***
@@ -32,14 +30,12 @@ To evaluate the created benchmark instances, four pre-processing steps, in which
 
 | Benchmark Instance     |     #Users| #Permissions | rho_UPA | Role Bound | Delta |    
 | ---------------------- |:---------:|:------------:|:-------:|:----------:|:-----:|
-| **PLAIN_small_01.rmp** |        46 |           41 |   0.282 |         25 |    16 |
-| **PLAIN_small_02.rmp** |        50 |           47 |   0.458 |         25 |    22 |
-| **PLAIN_small_03.rmp** |        45 |           89 |   0.310 |         25 |    20 |
-| **PLAIN_small_04.rmp** |        49 |           78 |   0.457 |         25 |    24 |
-| **PLAIN_small_05.rmp** |        95 |           90 |   0.153 |         50 |    40 |
-| **PLAIN_small_06.rmp** |       100 |           88 |   0.241 |         50 |    38 |
-| **PLAIN_small_07.rmp** |        99 |          177 |   0.512 |         30 |    69 |
-| **PLAIN_small_08.rmp** |       100 |          173 |   0.249 |         50 |    50 |
+| **PLAIN_medium_01.rmp** |      467 |          460 |   0.068 |        150 |   310 |
+| **PLAIN_medium_02.rmp** |      500 |          453 |   0.148 |        150 |   303 |
+| **PLAIN_medium_03.rmp** |      500 |          388 |   0.114 |        200 |   188 |
+| **PLAIN_medium_04.rmp** |      498 |          744 |   0.060 |        200 |   298 |
+| **PLAIN_medium_05.rmp** |      497 |          965 |   0.099 |        200 |   297 |
+| **PLAIN_medium_06.rmp** |      500 |          861 |   0.109 |        250 |   250 |
 
 
 ***
@@ -49,14 +45,13 @@ It is continuously updated, whenever new best solutions are reported:
 
 | Benchmark Instance     | Role Bound | Best* |    
 | ---------------------- |:----------:|:-----:|
-| **PLAIN_small_01.rmp** |         25 |    24 |
-| **PLAIN_small_02.rmp** |         25 |    29 |
-| **PLAIN_small_03.rmp** |         25 |    31 |
-| **PLAIN_small_04.rmp** |         25 |    34 |
-| **PLAIN_small_05.rmp** |         50 |    51 |
-| **PLAIN_small_06.rmp** |         50 |    63 |
-| **PLAIN_small_07.rmp** |         30 |    84 |
-| **PLAIN_small_08.rmp** |         50 |    65 |
+| **PLAIN_medium_01.rmp** |           |       |
+| **PLAIN_medium_02.rmp** |           |       |
+| **PLAIN_medium_03.rmp** |           |       |
+| **PLAIN_medium_04.rmp** |           |       |
+| **PLAIN_medium_05.rmp** |           |       |
+| **PLAIN_medium_06.rmp** |           |       |
+
 
 *Minimum number of roles (best solution quality found so far).
 
@@ -65,7 +60,3 @@ It is continuously updated, whenever new best solutions are reported:
 
 ***
 
-
-This work is currently undergoing a double-blind review process. Therefore, all information linking to persons or organizations are anonymized at present, but will be updated at the end of the review process.
-
-***
