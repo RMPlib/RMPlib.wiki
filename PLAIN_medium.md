@@ -8,6 +8,64 @@ This work is currently undergoing a double-blind review process. Therefore, all 
 
 ***
 
-PLAIN_medium instances
+### PLAIN_medium instances
 
 The PLAIN_medium Benchmark instances are created based on UA and PA matrices, that have 500 users and range from 150 to 250 roles and from 500 to 1000 permissions. An overview on the specific instances, the underlying UA and PA densities and the actual density of the resulting UPA matrix are given in the following Table:
+
+| Benchmark Instance     |     #Users| #Permissions | #Roles | rho_UA | rho_PA | rho_UPA |  
+| ---------------------- |:---------:|:------------:|:------:|:------:|:------:|:-------:|
+| **PLAIN_small_01.rmp** |        50 |           50 |     25 |    0.1 |    0.1 |   0.240 |
+| **PLAIN_small_02.rmp** |        50 |           50 |     25 |    0.2 |    0.1 |   0.433 |
+| **PLAIN_small_03.rmp** |        50 |          100 |     25 |    0.1 |    0.1 |   0.274 |
+| **PLAIN_small_04.rmp** |        50 |          100 |     25 |    0.2 |    0.1 |   0.386 |
+| **PLAIN_small_05.rmp** |       100 |          100 |     50 |   0.05 |   0.05 |   0.137 |
+| **PLAIN_small_06.rmp** |       100 |          100 |     50 |    0.1 |   0.05 |   0.216 |
+| **PLAIN_small_07.rmp** |       100 |          200 |     30 |    0.3 |    0.1 |   0.469 |
+| **PLAIN_small_08.rmp** |       100 |          200 |     50 |    0.1 |   0.05 |   0.221 |
+
+
+***
+
+### Results after Pre-Processing
+
+To evaluate the created benchmark instances, four pre-processing steps, in which redundant information is removed from the UPA matrix of the benchmark instance, are conducted to reduce the problem size. Subsequently, the optimization gap Delta, which denotes the difference between the minimum of the two trivial solutions of the Role Mining Problem (which equal the number of roles and the number of permissions after reduction) and the role bound (given by the underlying number of roles used for the creation of the benchmark instance, which serves as an natural upper bound to the minimum number of roles), is calculated. The results are presented in this Table:
+
+| Benchmark Instance     |     #Users| #Permissions | rho_UPA | Role Bound | Delta |    
+| ---------------------- |:---------:|:------------:|:-------:|:----------:|:-----:|
+| **PLAIN_small_01.rmp** |        46 |           41 |   0.282 |         25 |    16 |
+| **PLAIN_small_02.rmp** |        50 |           47 |   0.458 |         25 |    22 |
+| **PLAIN_small_03.rmp** |        45 |           89 |   0.310 |         25 |    20 |
+| **PLAIN_small_04.rmp** |        49 |           78 |   0.457 |         25 |    24 |
+| **PLAIN_small_05.rmp** |        95 |           90 |   0.153 |         50 |    40 |
+| **PLAIN_small_06.rmp** |       100 |           88 |   0.241 |         50 |    38 |
+| **PLAIN_small_07.rmp** |        99 |          177 |   0.512 |         30 |    69 |
+| **PLAIN_small_08.rmp** |       100 |          173 |   0.249 |         50 |    50 |
+
+
+***
+### Best Solutions found
+This Table presents the currently best known solution qualities for each benchmark for the Basic Role Mining Problem.   
+It is continuously updated, whenever new best solutions are reported:
+
+| Benchmark Instance     | Role Bound | Best* |    
+| ---------------------- |:----------:|:-----:|
+| **PLAIN_small_01.rmp** |         25 |    24 |
+| **PLAIN_small_02.rmp** |         25 |    29 |
+| **PLAIN_small_03.rmp** |         25 |    31 |
+| **PLAIN_small_04.rmp** |         25 |    34 |
+| **PLAIN_small_05.rmp** |         50 |    51 |
+| **PLAIN_small_06.rmp** |         50 |    63 |
+| **PLAIN_small_07.rmp** |         30 |    84 |
+| **PLAIN_small_08.rmp** |         50 |    65 |
+
+*Minimum number of roles (best solution quality found so far).
+
+
+
+
+***
+
+
+This work is currently undergoing a double-blind review process. Therefore, all information linking to persons or organizations are anonymized at present, but will be updated at the end of the review process.
+
+***
