@@ -58,34 +58,4 @@ To evaluate the created benchmark instances, four pre-processing steps, in which
 |   **COMP_04.3.rmp**    |      9971 |        10844 |  0.0057 |       3500 |  6471 |
 |   **COMP_04.4.rmp**    |      9997 |        10844 |  0.0067 |       3500 |  6471 |
 
-
-***
-### Best Solutions found
-This Table presents the currently best known solution qualities for each benchmark for the Basic Role Mining Problem.   
-It is continuously updated, whenever new best solutions are reported:
-
-| Benchmark Instance     | Role Bound | Best* |    
-| ---------------------- |:----------:|:-----:|
-|   **COMP_01.1.rmp**    |          |         |
-|   **COMP_01.2.rmp**    |          |         |
-|   **COMP_01.3.rmp**    |          |         |
-|   **COMP_01.4.rmp**    |          |         |
-|   **COMP_02.1.rmp**    |          |         |
-|   **COMP_02.2.rmp**    |          |         |
-|   **COMP_02.3.rmp**    |          |         |
-|   **COMP_02.4.rmp**    |          |         |
-|   **COMP_03.1.rmp**    |          |         |
-|   **COMP_03.2.rmp**    |          |         |
-|   **COMP_03.3.rmp**    |          |         |
-|   **COMP_03.4.rmp**    |          |         |
-|   **COMP_04.1.rmp**    |          |         |
-|   **COMP_04.2.rmp**    |          |         |
-|   **COMP_04.3.rmp**    |          |         |
-|   **COMP_04.4.rmp**    |          |         |
-
-*Minimum number of roles (best solution quality found so far).
-
-
-
-
 ***
