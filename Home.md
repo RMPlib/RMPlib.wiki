@@ -2,7 +2,7 @@
 
 Here you can find information on the different benchmark instances and extensions contained in the _RMPlib_. Please, click on [FAQs](FAQs) to get answers to frequently asked questions.
  
-[Introduction](Introduction)
+[Introduction](Introduction)   
 [Description of File Format](File_Format)   
   
 [PLAIN Benchmark](PLAIN_Benchmark)   
