@@ -37,14 +37,14 @@ To evaluate the created benchmark instances, four pre-processing steps, in which
 This Table presents the currently best known solution qualities for each benchmark for the Basic Role Mining Problem.   
 It is continuously updated, whenever new best solutions are reported:
 
-| Benchmark Instance      | Role Bound | Best* |    
-| ----------------------- |:----------:|:-----:|
-| **PLAIN_medium_01.rmp** |        150 |   151 |
-| **PLAIN_medium_02.rmp** |        150 |   416 |
-| **PLAIN_medium_03.rmp** |        200 |   309 |
-| **PLAIN_medium_04.rmp** |        200 |   218 |
-| **PLAIN_medium_05.rmp** |        200 |   497 |
-| **PLAIN_medium_06.rmp** |        250 |   500 |
+| Benchmark Instance      | Role Bound | Best* | Solution Method | Link to Solution |   
+| ----------------------- |:----------:|:-----:|:---------------:|:----------------:| 
+| **PLAIN_medium_01.rmp** |        150 |   151 |                 |                  |
+| **PLAIN_medium_02.rmp** |        150 |   416 |                 |                  |
+| **PLAIN_medium_03.rmp** |        200 |   309 |                 |                  |
+| **PLAIN_medium_04.rmp** |        200 |   218 |                 |                  |
+| **PLAIN_medium_05.rmp** |        200 |   497 |                 |                  |
+| **PLAIN_medium_06.rmp** |        250 |   500 |                 |                  |
 
 
 *Minimum number of roles (best solution quality found so far).
