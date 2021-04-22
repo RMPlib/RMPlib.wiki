@@ -12,3 +12,7 @@ Figure 1: .rmp file format (example).
 
 ***
 
+***.cmpl Files***
+
+.cmpl files extend the user-permission assignments obtained from the .rmp files by a set of compliance conflicts. At this, .rmp and .cmpl files can be combined if they coincide considering the number of permissions. An example of a .cmpl. file, which corresponds to the conflict matrix 𝐶 and the weight vector 𝑤 introduced in Equation (4) (see Section 6.1), is given in Figure 9. Again, the meta-section of the .cmpl-files informs about the name of the compliance file and copyright terms and gives a short description of the syntax of the data-section as well as the number of permissions and the number of compliance conflicts and severeness classes. The data-section first assigns weights to each severeness.
+
