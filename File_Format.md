@@ -28,6 +28,6 @@ Again, the meta-section of the .cmpl-files informs about the name of the complia
 
 .lic files extend the user-permission assignments obtained from the .rmp files by license costs. Again, .rmp and .lic files can be combined if they coincide considering the number of permissions. An example of a .lic file is given in Figure 3.
 
-
+![3](https://user-images.githubusercontent.com/79702835/115739180-fcaf5f80-a38d-11eb-8813-a5899a1e59e7.JPG)
 
 At this, the meta-section of .lic-files contains the name of the license costs file, copyright terms, a short description of the syntax of the data-section as well as the number of permissions and the number of different license categories. The data-section first assigns different prices to each license category LC. Subsequently, each permission is assigned to one license category.
