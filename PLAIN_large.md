@@ -39,12 +39,12 @@ It is continuously updated, whenever new best solutions are reported:
 
 | Benchmark Instance     | Role Bound | Best* | Solution Method | Link to Solution |   
 | ---------------------- |:----------:|:-----:|:---------------:|:----------------:| 
-| **PLAIN_large_01.rmp** |        250 |   527 |                 |                  |
-| **PLAIN_large_02.rmp** |        500 |   993 |                 |                  |
-| **PLAIN_large_03.rmp** |        500 |   789 |                 |                  |
-| **PLAIN_large_04.rmp** |        400 |   433 |                 |                  |
-| **PLAIN_large_05.rmp** |        400 | 1,000 |                 |                  |
-| **PLAIN_large_06.rmp** |        500 |   529 |                 |                  |
+| **PLAIN_large_01.rmp** |        250 |   527 | addRole-EA [1]  |                  |
+| **PLAIN_large_02.rmp** |        500 |   993 | addRole-EA [1]  |                  |
+| **PLAIN_large_03.rmp** |        500 |   789 | addRole-EA [1]  |                  |
+| **PLAIN_large_04.rmp** |        400 |   433 | addRole-EA [1]  |                  |
+| **PLAIN_large_05.rmp** |        400 | 1,000 | addRole-EA [1]  |                  |
+| **PLAIN_large_06.rmp** |        500 |   529 | addRole-EA [1]  |                  |
 
 
 *Minimum number of roles (best solution quality found so far).
