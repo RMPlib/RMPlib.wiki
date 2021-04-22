@@ -39,7 +39,7 @@ It is continuously updated, whenever new best solutions are reported:
 
 | Benchmark Instance     | Role Bound | Best* | Solution Method | Link to Solution |   
 | ---------------------- |:----------:|:-----:|:---------------:|:----------------:| 
-| **PLAIN_small_01.rmp** |         25 |    24 | addRole-EA [1]  |                  |
+| **PLAIN_small_01.rmp** |         25 |    24 | addRole-EA [1]  | [Solution]()     |
 | **PLAIN_small_02.rmp** |         25 |    29 |                 |                  |
 | **PLAIN_small_03.rmp** |         25 |    31 |                 |                  |
 | **PLAIN_small_04.rmp** |         25 |    34 |                 |                  |
@@ -50,7 +50,7 @@ It is continuously updated, whenever new best solutions are reported:
 
 *Minimum number of roles (best solution quality found so far).
 
-[1] 
+[1]   
 Simon Anderer, Daniel Kreppein, Bernd Scheuermann, and Sanaz Mostaghim. 2020.   
 **The addRole-EA: A New Evolutionary Algorithm for the Role Mining Problem.**   
 _In Proceedings of the 12th International Joint Conference on Computational Intelligence, IJCCI 2020,_   
