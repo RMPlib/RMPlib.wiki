@@ -58,7 +58,7 @@ This work is currently undergoing a double-blind review process. Therefore, all 
 
 ***
 
-### [1] The addRole-EA: A New Evolutionary Algorithm for the Role Mining Problem.    
+**[1] The addRole-EA: A New Evolutionary Algorithm for the Role Mining Problem.**    
 Simon Anderer, Daniel Kreppein, Bernd Scheuermann, and Sanaz Mostaghim. 2020.   
 _In Proceedings of the 12th International Joint Conference on Computational Intelligence, IJCCI 2020,_   
 _Budapest, Hungary, November 2-4, 2020, SCITEPRESS, 155–166._   
