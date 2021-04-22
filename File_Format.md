@@ -14,9 +14,20 @@ Figure 1: .rmp file format (example).
 
 ***.cmpl Files***
 
-.cmpl files extend the user-permission assignments obtained from the .rmp files by a set of compliance conflicts. At this, .rmp and .cmpl files can be combined if they coincide considering the number of permissions. An example of a .cmpl. file, which corresponds to the conflict matrix 𝐶 and the weight vector 𝑤 introduced in Equation (4) (see Section 6.1), is given in Figure 2. Again, the meta-section of the .cmpl-files informs about the name of the compliance file and copyright terms and gives a short description of the syntax of the data-section as well as the number of permissions and the number of compliance conflicts and severeness classes. The data-section first assigns weights to each severeness.
+.cmpl files extend the user-permission assignments obtained from the .rmp files by a set of compliance conflicts. At this, .rmp and .cmpl files can be combined if they coincide considering the number of permissions. An example of a .cmpl. file, which corresponds to the conflict matrix 𝐶 and the weight vector 𝑤 introduced in Equation (4) (see Section 6.1), is given in Figure 2. 
 
 ![2](https://user-images.githubusercontent.com/79702835/115738111-07b5c000-a38d-11eb-899a-26a95a1504e0.JPG)
 
 Figure 2: .cmpl file format (example).
 
+Again, the meta-section of the .cmpl-files informs about the name of the compliance file and copyright terms and gives a short description of the syntax of the data-section as well as the number of permissions and the number of compliance conflicts and severeness classes. The data-section first assigns weights to each severeness. class 𝑆𝐶. In this way, weights are defined centrally and can easily be modified, if needed. Subsequently, all compliance conflicts 𝑆𝑜𝐷𝑖 are listed. Each line represents one compliance conflict, the corresponding severeness class and the concerned permissions. Compliance conflict 𝑆𝑜𝐷0 in Figure 2, for example, is assigned to severeness class 𝑆𝐶3, thus has a weight of 8, and comprises permissions 𝑝0, 𝑝4 and 𝑝6.
+
+***
+
+***.lic Files***
+
+.lic files extend the user-permission assignments obtained from the .rmp files by license costs. Again, .rmp and .lic files can be combined if they coincide considering the number of permissions. An example of a .lic file is given in Figure 3.
+
+
+
+At this, the meta-section of .lic-files contains the name of the license costs file, copyright terms, a short description of the syntax of the data-section as well as the number of permissions and the number of different license categories. The data-section first assigns different prices to each license category LC. Subsequently, each permission is assigned to one license category.
