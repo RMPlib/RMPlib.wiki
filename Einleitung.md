@@ -5,8 +5,8 @@ Role Based Access Control is a widely spread concept in cyber security. Thus, th
 This platform introduces the RMP as binary matrix decomposition problem, using the following definitions:
 
 • 𝑈 = {𝑢<sub>1</sub>, 𝑢<sub>2</sub>, ..., 𝑢<sub>m</sub>} a set of 𝑚 = |𝑈 | users
-• 𝑃 = {𝑝<sub>1</sub>, 𝑝<sub>2</sub>, ..., 𝑝<sub>n</sub>} a set of 𝑛 = |𝑃 | permissions
-• 𝑅 = {𝑟<sub>1</sub>, 𝑟<sub>2</sub>, ..., 𝑟<sub>k</sub> } a set of 𝑘 = |𝑅| roles
+ • 𝑃 = {𝑝<sub>1</sub>, 𝑝<sub>2</sub>, ..., 𝑝<sub>n</sub>} a set of 𝑛 = |𝑃 | permissions
+ • 𝑅 = {𝑟<sub>1</sub>, 𝑟<sub>2</sub>, ..., 𝑟<sub>k</sub> } a set of 𝑘 = |𝑅| roles
 
 • 𝑈 𝑃𝐴 ∈ {0, 1}<sup>mxn</sup> the user-permission assignment matrix, where 𝑈 𝑃𝐴<sub>ij</sub> = 1 implies, that permission 𝑝<sub>j</sub> is 
   assigned to user 𝑢𝑖
