@@ -25,7 +25,7 @@ Based on these definitions, the Basic Role Mining Problem can now be described:
 Given a set of users 𝑈 , a set of permissions 𝑃 and a user-permission assignment 𝑈𝑃𝐴, find a minimal set of Roles 𝑅, a corresponding user-role assignment 𝑈𝐴 and a role-permission assignment 𝑃𝐴, such that each user has exactly the set of permissions granted by the 𝑈𝑃𝐴 matrix. 
 The number of deviations which is given by ∥𝐷𝑈 𝑃𝐴 − 𝑈 𝑃𝐴∥<sub>1</sub> can now be taken into account as further optimization criteria in role miming problems. From this, different variants like Edge RMP, Minimal Noise RMP or 𝛿-approx. RMP of the Role Mining Problem can be defined (see Table 1).
 
-
+![Different variants of the Role Mining Problem](https://user-images.githubusercontent.com/79702835/115887876-a6582480-a452-11eb-9392-37fba6a343ac.JPG)
 
 
 ***
