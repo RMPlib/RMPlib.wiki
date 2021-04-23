@@ -3,7 +3,7 @@
 Role Based Access Control is a widely spread concept in cyber security. Thus, the (NP-complete) Role Mining Problem (RMP), which consists of finding an optimal set of roles and a corresponding assignment of those roles to users, is of great scientific interest. Over the last years, different algorithms have been developed to search for good solutions to the RMP. However, conclusive benchmarks for thorough comparison of the developed methods are rarely known. This platform is a library for the Role Mining Problem, containing a set of new industry-oriented benchmark instances partly taken from real-world use cases, partly created synthetically.
 
 This platform introduces the RMP as binary matrix decomposition problem, using the following definitions:
-
+```
 • 𝑈 = {𝑢<sub>1</sub>, 𝑢<sub>2</sub>, ..., 𝑢<sub>m</sub>} a set of 𝑚 = |𝑈 | users
 
 • 𝑃 = {𝑝<sub>1</sub>, 𝑝<sub>2</sub>, ..., 𝑝<sub>n</sub>} a set of 𝑛 = |𝑃 | permissions
@@ -18,7 +18,7 @@ This platform introduces the RMP as binary matrix decomposition problem, using t
 
 • 𝑃𝐴 ∈ {0, 1}<sup>mxk</sup> the role-permission assignment matrix, where 𝑃𝐴<sub>ij</sub> = 1 implies, that role 𝑟<sub>i</sub> contains 
   permission 𝑝<sub>j</sub>.
-
+```
 
 
 ***
