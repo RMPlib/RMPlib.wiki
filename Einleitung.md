@@ -21,6 +21,13 @@ This platform introduces the RMP as binary matrix decomposition problem, using t
 • 𝑃𝐴 ∈ {0, 1}<sup>mxk</sup> the role-permission assignment matrix, where 𝑃𝐴<sub>ij</sub> = 1 implies, that role 𝑟<sub>i</sub> contains 
   permission 𝑝<sub>j</sub>.
 
+Based on these definitions, the Basic Role Mining Problem can now be described:
+
+|𝑅| → 𝑚𝑖𝑛                         (1)
+𝑠.𝑡 . ∥𝑈 𝑃𝐴 − 𝑈𝐴 ⊗ 𝑃𝐴∥1 = 0      (2)
+
+where ∥.∥1 denotes the 𝐿1-norm for matrices and ⊗ the Boolean Matrix Multiplication:
+(𝑈𝐴 ⊗ 𝑃𝐴)𝑖𝑗 =Ü𝑘𝑙=1(𝑈𝐴𝑖𝑙 ∧ 𝑃𝐴𝑙 𝑗).  (3)
 
 
 ***
