@@ -61,13 +61,13 @@ To evaluate the created benchmark instances, four pre-processing steps, in which
 ***
 ### COMP_01.1.rmp
 
-| Benchmark Instance     |     #Users| #Permissions | #Roles |  rho_UA,c_i | rho_PA,c_i |   
-| ---------------------- |:---------:|:------------:|:------:|:-----------:|:----------:|
-|  Comp 1                |       500 |        1,000 |    200 |       0.025 |      0.01  |
-|  Comp 2                |       200 |          400 |     80 |       0.05  |      0.02  |
-|  Comp 3                |       150 |          300 |     60 |       0.1   |      0.025 |
-|  Comp 4                |       100 |          200 |     40 |       0.1   |      0.05  |
-|  Comp 5                |        40 |          100 |     20 |       0.2   |      0.05  |
-|  _Admin Users_         |        10 |              |        |       0.3   |            |
+| Component       |     #Users| #Permissions | #Roles |  rho_UA,c_i | rho_PA,c_i |   
+| --------------- |:---------:|:------------:|:------:|:-----------:|:----------:|
+|  _Component 1_  |       500 |        1,000 |    200 |       0.025 |      0.01  |
+|  _Component 2_  |       200 |          400 |     80 |       0.05  |      0.02  |
+|  _Component 3_  |       150 |          300 |     60 |       0.1   |      0.025 |
+|  _Component 4_  |       100 |          200 |     40 |       0.1   |      0.05  |
+|  _Component 5_  |        40 |          100 |     20 |       0.2   |      0.05  |
+|  _Admin Users_  |        10 |              |        |       0.3   |            |
 
 ***
