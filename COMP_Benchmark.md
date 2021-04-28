@@ -61,12 +61,8 @@ To evaluate the created benchmark instances, four pre-processing steps, in which
 ***
 ### COMP_01.1.rmp
 
-| Benchmark Instance     |     #Users| #Permissions | rho_UPA | Role Bound | Delta |    
-| ---------------------- |:---------:|:------------:|:-------:|:----------:|:-----:|
-|   **COMP_01.1.rmp**    |       991 |         1353 |  0.0332 |        400 |   591 |
-|   **COMP_01.2.rmp**    |       999 |         1353 |  0.0406 |        400 |   599 |
-|   **COMP_01.3.rmp**    |       991 |         1491 |  0.0359 |        400 |   591 |
-|   **COMP_01.4.rmp**    |       999 |         1491 |  0.0439 |        400 |   599 |
-|   **COMP_02.1.rmp**    |      4957 |         5804 |  0.0084 |       2000 |  2957 |
-|   **COMP_02.2.rmp**    |      4997 |         5804 |  0.0100 |       2000 |  2997 |
-|   **COMP_02.3.rmp**    |      4961 |         7801 |  0.0101 |       2000 |  2961 |
+| Benchmark Instance     |     #Users| #Permissions | #Roles |  rho_UA,c_i | rho_PA,c_i |   
+| ---------------------- |:---------:|:------------:|:------:|:-----------:|:----------:|
+|  Comp 1                |       500 |        1,000 |    200 |       0.025 |       0.01 |
+
+
