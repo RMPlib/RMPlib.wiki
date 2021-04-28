@@ -59,7 +59,7 @@ To evaluate the created benchmark instances, four pre-processing steps, in which
 |   **COMP_04.4.rmp**    |      9997 |        10844 |  0.0067 |       3500 |  6471 |
 
 ***
-### COMP_01.1.rmp
+### COMP_01.x.rmp
 
 | Component       |     #Users| #Permissions | #Roles |  rho_{UA,c_i} | rho_{PA,c_i} |   
 | --------------- |:---------:|:------------:|:------:|:-------------:|:------------:|
