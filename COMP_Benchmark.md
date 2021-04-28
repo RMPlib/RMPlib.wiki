@@ -68,4 +68,6 @@ To evaluate the created benchmark instances, four pre-processing steps, in which
 |  Comp 3                |       150 |          300 |     60 |       0.1   |      0.025 |
 |  Comp 4                |       100 |          200 |     40 |       0.1   |      0.05  |
 |  Comp 5                |        40 |          100 |     20 |       0.2   |      0.05  |
-|  Admin Users           |        10 |              |        |       0.3   |            |
+|  _Admin Users_         |        10 |              |        |       0.3   |            |
+
+***
