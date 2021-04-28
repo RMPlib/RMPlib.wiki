@@ -12,7 +12,7 @@ This work is currently undergoing a double-blind review process. Therefore, all 
 
 The COMP_x Benchmark instances are created based on UA and PA matrices, that range from 1000 to 10000 users, 400 to 3500 roles and from 2000 to 20000 permissions. An overview on the specific instances, the underlying UA and PA densities and the actual density of the resulting UPA matrix are given in the following Table:
 
-| Benchmark Instance|   #Users  | #Permissions | #Roles  | #Comps  | rho_UA |   rho_PA  | rho_UPA  |  
+| Benchmark Instance|   #Users  | #Permissions | #Roles  | #Components  | rho_UA |   rho_PA  | rho_UPA  |  
 | ----------------- |:---------:|:------------:|:-------:|:-------:|:------:|:---------:|:--------:|
 | **COMP_01.1.rmp** |      1000 |          2000 |    400 |    5    |  0.0   |    0.0    |   0.0246 |
 | **COMP_01.2.rmp** |      1000 |          2000 |    400 |    5    |  0.005 |    0.0    |   0.0303 |
@@ -63,6 +63,9 @@ To evaluate the created benchmark instances, four pre-processing steps, in which
 
 | Benchmark Instance     |     #Users| #Permissions | #Roles |  rho_UA,c_i | rho_PA,c_i |   
 | ---------------------- |:---------:|:------------:|:------:|:-----------:|:----------:|
-|  Comp 1                |       500 |        1,000 |    200 |       0.025 |       0.01 |
-
-
+|  Comp 1                |       500 |        1,000 |    200 |       0.025 |      0.01  |
+|  Comp 2                |       200 |          400 |     80 |       0.05  |      0.02  |
+|  Comp 3                |       150 |          300 |     60 |       0.1   |      0.025 |
+|  Comp 4                |       100 |          200 |     40 |       0.1   |      0.05  |
+|  Comp 5                |        40 |          100 |     20 |       0.2   |      0.05  |
+|  Admin Users           |        10 |              |        |       0.3   |            |
