@@ -61,6 +61,8 @@ To evaluate the created benchmark instances, four pre-processing steps, in which
 ***
 ### COMP_01.1.rmp
 
+The _COMP_01.1.rmp_ instance serves a basis for the cretation of _COMP_01.2.rmp_, _COMP_01.3.rmp_ and _COMP_01.4.rmp_.
+
 | Component       |     #Users| #Permissions | #Roles |  rho_{UA,c_i} | rho_{PA,c_i} |   
 | --------------- |:---------:|:------------:|:------:|:-------------:|:------------:|
 |  _Component 1_  |       500 |        1,000 |    200 |         0.025 |        0.01  |
