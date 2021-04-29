@@ -39,7 +39,7 @@ It is continuously updated, whenever new best solutions are reported:
 
 | Benchmark Instance     | Role Bound | Best* | Solution Method | Link to Solution |   
 | ---------------------- |:----------:|:-----:|:---------------:|:----------------:| 
-| **PLAIN_small_01.rmp** |         25 |    24 | addRole-EA [1]  |   [UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt), [PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)  |
+| **PLAIN_small_01.rmp** |         25 |    24 | addRole-EA [1]  |   _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_  |
 | **PLAIN_small_02.rmp** |         25 |    29 | addRole-EA [1]  |   [UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt), [PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)  |
 | **PLAIN_small_03.rmp** |         25 |    31 | addRole-EA [1]  |   [UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt), [PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)  |
 | **PLAIN_small_04.rmp** |         25 |    34 | addRole-EA [1]  |   [UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt), [PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)  |
