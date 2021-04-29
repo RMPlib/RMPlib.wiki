@@ -34,7 +34,7 @@ To evaluate the created benchmark instances, four pre-processing steps, in which
 
 ***
 ### Best Solutions found
-This Table presents the currently best known solution qualities for each benchmark for the Basic Role Mining Problem.   
+This Table presents the currently best known solution qualities for each benchmark for the Basic RMP.   
 It is continuously updated, whenever new best solutions are reported:
 
 | Benchmark Instance     | Role Bound | Best* | Solution Method | Link to Solution |   
