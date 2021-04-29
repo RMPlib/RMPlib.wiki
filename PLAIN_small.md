@@ -39,14 +39,14 @@ It is continuously updated, whenever new best solutions are reported:
 
 | Benchmark Instance     | Role Bound | Best* | Solution Method | Link to Solution |   
 | ---------------------- |:----------:|:-----:|:---------------:|:----------------:| 
-| **PLAIN_small_01.rmp** |         25 |    24 | addRole-EA [1]  |   _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_  |
-| **PLAIN_small_02.rmp** |         25 |    29 | addRole-EA [1]  |   _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_  |
-| **PLAIN_small_03.rmp** |         25 |    31 | addRole-EA [1]  |   _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_  |
-| **PLAIN_small_04.rmp** |         25 |    34 | addRole-EA [1]  |   _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_  |
-| **PLAIN_small_05.rmp** |         50 |    51 | addRole-EA [1]  |   _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_  |
-| **PLAIN_small_06.rmp** |         50 |    63 | addRole-EA [1]  |   _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_  |
-| **PLAIN_small_07.rmp** |         30 |    84 | addRole-EA [1]  |   _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_  |
-| **PLAIN_small_08.rmp** |         50 |    65 | addRole-EA [1]  |   _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_  |
+| **PLAIN_small_01.rmp** |         25 |    24 | addRole-EA [1]  |   _UA, PA_       |
+| **PLAIN_small_02.rmp** |         25 |    29 | addRole-EA [1]  |   _UA, PA_       |
+| **PLAIN_small_03.rmp** |         25 |    31 | addRole-EA [1]  |   _UA, PA_       |
+| **PLAIN_small_04.rmp** |         25 |    34 | addRole-EA [1]  |   _UA, PA_       |
+| **PLAIN_small_05.rmp** |         50 |    51 | addRole-EA [1]  |   _UA, PA_       |
+| **PLAIN_small_06.rmp** |         50 |    63 | addRole-EA [1]  |   _UA, PA_       |
+| **PLAIN_small_07.rmp** |         30 |    84 | addRole-EA [1]  |   _UA, PA_       |
+| **PLAIN_small_08.rmp** |         50 |    65 | addRole-EA [1]  |   _UA, PA_       |
 
 *Minimum number of roles (best solution quality found so far).
 
