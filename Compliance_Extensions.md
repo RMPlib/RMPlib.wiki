@@ -6,9 +6,7 @@ Here, for example, SoD-conflict 𝑆𝑜𝐷<sub>0</sub>, which corresponds to t
 
 
 
-From this, 𝐶𝑆 (𝜋), the so-called Compliance Score, of an RMP solution candidate 𝜋, can easily be derived and included as further objective criteria in the role mining process:
-
-where 1I𝐿 := (1, 1, 1, ..., 1)<sup>L</sup> is the 𝐿-dimensional all-ones vector.
+From this, 𝐶𝑆 (𝜋), the so-called Compliance Score, of an RMP solution candidate 𝜋, can easily be derived and included as further objective criteria in the role mining process: 𝐶𝑆 (𝜋) := (𝛿 (𝜋) · 𝑤)<sup>T</sup> · 1I<sub>L</sub>, where 1I𝐿 := (1, 1, 1, ..., 1)<sup>L</sup> is the 𝐿-dimensional all-ones vector.
 
 
 Description of all Compliance extension files.  
