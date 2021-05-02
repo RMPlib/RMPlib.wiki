@@ -1,5 +1,16 @@
 One main aim of real-world role mining is to provide the means for access control and to foster compliance in IT systems. Therefore, the permission set of each user should only contain the exact amount of permissions needed to execute the user’s given tasks. Critical combinations of permissions, which would allow for known patterns of erroneous or fraudulent behavior, are identified a priori and summarized in a set of compliance conflicts. For this, Li  define Separation of Duty (SoD) policies as 𝑠𝑜𝑑⟨𝑃˜, 𝑚˜⟩, where 𝑃˜ ⊆ 𝑃 is the set of permissions, required to perform a sensitive task, while 𝑚˜ is the minimum number of users needed to cover all permissions contained in 𝑃˜.  Based on the definition of the RMP as matrix decomposition problem in the introduction, an SoD-conflict matrix 𝐶 ∈ {0, 1}<sup>Lxn</sup> can be introduced. At this, 𝐿 equals the total amount of SoD-conflicts and each row in 𝐶 represents one SoD-conflict, where 𝐶<sub>lj</sub> = 1 implies, that the 𝑙-th SoD-conflict contains permission 𝑝<sub>j</sub>. To further differentiate the level of severeness of SoD-conflicts, an additional weight vector 𝑤 ∈ IR<sup>l</sup> is introduced. An example of a conflict matrix 𝐶 and a corresponding weight vector 𝑤 is given in the following illustration:
 
+
+
+Here, for example, SoD-conflict 𝑆𝑜𝐷<sub>0</sub>, which corresponds to the first line of the matrix, includes permission 𝑝<sub>0</sub>, 𝑝<sub>4</sub> and 𝑝<sub>6</sub> and is assigned a weight value of 8. Furthermore, matrix 𝛿 (𝜋) ∈ {0, 1}<sup>mxL</sup>, representing the conflicts of each user considering an RMP solution candidate 𝜋, is defined in the following:
+
+
+
+From this, 𝐶𝑆 (𝜋), the so-called Compliance Score, of an RMP solution candidate 𝜋, can easily be derived and included as further objective criteria in the role mining process:
+
+where 1I𝐿 := (1, 1, 1, ..., 1)<sup>L</sup> is the 𝐿-dimensional all-ones vector.
+
+
 Description of all Compliance extension files.  
 
 ***
