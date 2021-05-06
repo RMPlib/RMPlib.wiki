@@ -2,7 +2,8 @@ One main aim of real-world role mining is to provide the means for access contro
 
 ![Compl_SoD-Matrix](https://user-images.githubusercontent.com/79702835/116828086-cbf4d480-ab9c-11eb-8d9f-949b9f1234f7.JPG)
 
-Here, for example, SoD-conflict 𝑆𝑜𝐷<sub>0</sub>, which corresponds to the first line of the matrix, includes permission 𝑝<sub>0</sub>, 𝑝<sub>4</sub> and 𝑝<sub>6</sub> and is assigned a weight value of 8. Furthermore, matrix 𝛿 (𝜋) ∈ {0, 1}<sup>mxL</sup>, representing the conflicts of each user considering an RMP solution candidate 𝜋, is defined in the following:
+Here, for example, SoD-conflict 𝑆𝑜𝐷<sub>0</sub>, which corresponds to the first line of the matrix, includes permission 𝑝<sub>0</sub>, 𝑝<sub>4</sub> and 𝑝<sub>6</sub> and is assigned a weight value of 8.  It can easily be verified whether the permission set of a user contains a given SoD-conflict, simply
+by comparing the user’s permissions obtained from the 𝐷𝑈𝑃𝐴 matrix and the permissions contained in the permission set of the SoD-conflict. From this, matrix 𝛿 (𝜋) ∈ {0, 1}<sup>mxL</sup>, representing the conflicts of each user considering an RMP solution candidate 𝜋, is defined in the following:
 
 ![Matrix representing the conflicts](https://user-images.githubusercontent.com/79702835/117294231-b02a5080-ae72-11eb-8dc1-73d9c8a4e364.JPG)
 
