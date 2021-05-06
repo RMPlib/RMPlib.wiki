@@ -622,6 +622,7 @@ Number of Severeness Classes: 5
 Roles and Separation-of-Duty.**
 <br/>
 ACM Trans. Inf. Syst. Secur. 10, 2 (May 2007), 5–es.
+<br/>
 https://doi.org/10.1145/1237500.1237501
 
 ***
