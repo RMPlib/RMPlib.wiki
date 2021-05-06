@@ -618,6 +618,8 @@ Number of Severeness Classes: 5
 
 ***
 
-This work is currently undergoing a double-blind review process. Therefore, all information linking to persons or organizations are anonymized at present, but will be updated at the end of the review process.
+[1] Ninghui Li, Mahesh V. Tripunitara, and Ziad Bizri. 2007. On Mutually Exclusive
+Roles and Separation-of-Duty. ACM Trans. Inf. Syst. Secur. 10, 2 (May 2007), 5–es.
+https://doi.org/10.1145/1237500.1237501
 
 ***
