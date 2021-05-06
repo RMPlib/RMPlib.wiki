@@ -11,8 +11,7 @@ From this, 𝐶𝑆 (𝜋), the so-called Compliance Score, of an RMP solution c
 
 ![RMP solution candidate](https://user-images.githubusercontent.com/79702835/117293995-66416a80-ae72-11eb-9b81-1854a1a39fca.JPG), 
 
-where 1I𝐿 := (1, 1, 1, ..., 1)<sup>L</sup> is the 𝐿-dimensional all-ones vector.
-
+where 1I𝐿 := (1, 1, 1, ..., 1)<sup>L</sup> is the 𝐿-dimensional all-ones vector.  
 
 Description of all Compliance extension files.  
 
