@@ -4,6 +4,10 @@
 
 Another real-world aspect, especially in the case of SAP systems,consists in the consideration of license costs. Usually, each permission is assigned to one license category, which determines the corresponding license costs. In this context, permissions that allow for the creation or modification of data are more expensive than permissions that only allow for the viewing of data. In the case of SAP, there are typically four main classes: Developer, Professional, Limited Professional and Employee. Furthermore, there are several specialized license categories e.g. for administrators or self-service. The license costs for one user equal the costs of the license category containing the user’s most expensive permission. Since there is a large price difference between the different license categories, it may be worthwhile to reconsider a company’s authorization structure and optimize it in terms of license costs. To reflect this, the license costs can be included as further objective criteria in the role mining process. Thus, the following measure 𝐿𝐶(𝜋), describing the license costs for a RMP solution candidate 𝜋 can be defined:
 
+![license costs](https://user-images.githubusercontent.com/79702835/117311567-96920480-ae84-11eb-9795-c55e2c324474.JPG)
+
+where 𝑐𝜋 : 𝑈 ↦→ [0, ∞) maps each user to the costs of the license category containing the user’s most expensive permission provided through the underlying RMP solution candidate 𝜋.
+In the following can be found detailed analysis, including the license costs of the original UPA matrices of all compatible PLAIN_x and COMP_x benchmark instances as well as the underlying prices and the distribution of users to license categories
 
 ***
 
