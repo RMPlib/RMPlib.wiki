@@ -6,7 +6,7 @@ Another real-world aspect, especially in the case of SAP systems,consists in the
 
 ![license costs](https://user-images.githubusercontent.com/79702835/117311567-96920480-ae84-11eb-9795-c55e2c324474.JPG)
 
-where 𝑐𝜋 : 𝑈 ↦→ [0, ∞) maps each user to the costs of the license category containing the user’s most expensive permission provided through the underlying RMP solution candidate 𝜋.
+where 𝑐<sub>𝜋</sub> : 𝑈 ↦→ [0, ∞) maps each user to the costs of the license category containing the user’s most expensive permission provided through the underlying RMP solution candidate 𝜋.
 
 In the following can be found detailed analysis, including the license costs of the original UPA matrices of all compatible PLAIN_x and COMP_x benchmark instances as well as the underlying prices and the distribution of users to license categories
 
