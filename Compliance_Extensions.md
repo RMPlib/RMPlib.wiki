@@ -1,4 +1,4 @@
-One main aim of real-world role mining is to provide the means for access control and to foster compliance in IT systems. Therefore, the permission set of each user should only contain the exact amount of permissions needed to execute the user’s given tasks. Critical combinations of permissions, which would allow for known patterns of erroneous or fraudulent behavior, are identified a priori and summarized in a set of compliance conflicts. For this, Li   et al. [1] define Separation of Duty (SoD) policies as 𝑠𝑜𝑑⟨𝑃˜, 𝑚˜⟩, where 𝑃˜ ⊆ 𝑃 is the set of permissions, required to perform a sensitive task, while 𝑚˜ is the minimum number of users needed to cover all permissions contained in 𝑃˜.  Based on the definition of the RMP as matrix decomposition problem in the introduction, an SoD-conflict matrix 𝐶 ∈ {0, 1}<sup>Lxn</sup> can be introduced. At this, 𝐿 equals the total amount of SoD-conflicts and each row in 𝐶 represents one SoD-conflict, where 𝐶<sub>lj</sub> = 1 implies, that the 𝑙-th SoD-conflict contains permission 𝑝<sub>j</sub>. To further differentiate the level of severeness of SoD-conflicts, an additional weight vector 𝑤 ∈ IR<sup>L</sup> is introduced. An example of a conflict matrix 𝐶 and a corresponding weight vector 𝑤 is given in the following illustration:
+One main aim of real-world role mining is to provide the means for access control and to foster compliance in IT systems. Therefore, the permission set of each user should only contain the exact amount of permissions needed to execute the user’s given tasks. Critical combinations of permissions, which would allow for known patterns of erroneous or fraudulent behavior, are identified a priori and summarized in a set of compliance conflicts. For this, Li   et al. [1] define Separation of Duty (SoD) policies as 𝑠𝑜𝑑⟨𝑃˜, 𝑚˜⟩, where 𝑃˜ ⊆ 𝑃 is the set of permissions, required to perform a sensitive task, while 𝑚˜ is the minimum number of users needed to cover all permissions contained in 𝑃˜. Based on this definition of SoD conflicts, Sanara et al. introduce the concept of Statically Mutually Exclusive Roles, resulting in so-called 𝑡-𝑚 SMER constraints. At this, a 𝑡-𝑚 SMER constraint specifies a set of 𝑚 roles, of which only less that 𝑡 roles can be assigned to the same user. In addition, approaches for the generation of such SMER-constraints and for SoD-aware role mining are presented [2]. However, in the typical SAP use cases considered, 𝑚˜ = 2 holds, such that all SoD-conflicts can be represented as set of permissions, which should not all be contained in a single user’s permission set. Furthermore, the concept of roles being mutually exclusive is weakened by the introduction of so-called severeness classes, which specify the severeness of SoD-conflicts by assigning a weight to each conflict.  Based on the definition of the RMP as matrix decomposition problem in the introduction, an SoD-conflict matrix 𝐶 ∈ {0, 1}<sup>Lxn</sup> can be introduced. At this, 𝐿 equals the total amount of SoD-conflicts and each row in 𝐶 represents one SoD-conflict, where 𝐶<sub>lj</sub> = 1 implies, that the 𝑙-th SoD-conflict contains permission 𝑝<sub>j</sub>. To further differentiate the level of severeness of SoD-conflicts, an additional weight vector 𝑤 ∈ IR<sup>L</sup> is introduced. An example of a conflict matrix 𝐶 and a corresponding weight vector 𝑤 is given in the following illustration:
 
 ![Compl_SoD-Matrix](https://user-images.githubusercontent.com/79702835/116828086-cbf4d480-ab9c-11eb-8d9f-949b9f1234f7.JPG)
 
@@ -618,11 +618,16 @@ Number of Severeness Classes: 5
 
 ***
 
-**[1] Ninghui Li, Mahesh V. Tripunitara, and Ziad Bizri. 2007. On Mutually Exclusive
-Roles and Separation-of-Duty.**
+**[1] Ninghui Li, Mahesh V. Tripunitara, and Ziad Bizri. 2007. On Mutually Exclusive Roles and Separation-of-Duty.**
 <br/>
 ACM Trans. Inf. Syst. Secur. 10, 2 (May 2007), 5–es.
 <br/>
 https://doi.org/10.1145/1237500.1237501
 
+
+**[2] Prasuna Sarana, Arindam Roy, Shamik Sural, Jaideep Vaidya, and Vijayalakshmi Atluri. 2015. Role Mining in the Presence of Separation of Duty Constraints.** 
+<br/>
+In Proceedings of the 11th International Conference on Information Systems Security - Volume 9478 (Kolkata, India) (ICISS 2015). Springer-Verlag, Berlin, Heidelberg, 98–117.
+<br/>
+https://doi.org/10.1007/978-3-319-26961-0_7
 ***
