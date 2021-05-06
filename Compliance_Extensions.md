@@ -4,7 +4,9 @@ One main aim of real-world role mining is to provide the means for access contro
 
 Here, for example, SoD-conflict 𝑆𝑜𝐷<sub>0</sub>, which corresponds to the first line of the matrix, includes permission 𝑝<sub>0</sub>, 𝑝<sub>4</sub> and 𝑝<sub>6</sub> and is assigned a weight value of 8. Furthermore, matrix 𝛿 (𝜋) ∈ {0, 1}<sup>mxL</sup>, representing the conflicts of each user considering an RMP solution candidate 𝜋, is defined in the following:
 
+
 ![Matrix representing the conflicts](https://user-images.githubusercontent.com/79702835/116828103-f050b100-ab9c-11eb-9de0-3284874157bd.JPG)
+
 
 From this, 𝐶𝑆 (𝜋), the so-called Compliance Score, of an RMP solution candidate 𝜋, can easily be derived and included as further objective criteria in the role mining process: 
 ![RMP solution candidate](https://user-images.githubusercontent.com/79702835/117293600-e3b8ab00-ae71-11eb-95fa-a63c5f9a4ef1.JPG), 
