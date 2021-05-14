@@ -7,7 +7,8 @@ Figure 1: Exemplary customer UPA matrix before clustering.
 
 Figure 2 shows the same 𝑈𝑃𝐴 matrix after the reordering of rows and columns during the clustering procedure. While the 𝑈𝑃𝐴 matrix before clustering already suggests the existence of certain patterns underlying its distribution, the clustering procedure reveals a distinct block structure. Closer examination of the nature of this block structure shows, that the majority of permissions can be uniquely assigned to functional areas of the ERP system. This complies with the methodology of SAP, where permissions belong to functional areas - so-called components - of the SAP system (e.g. accounting, sales and distribution, controlling etc.)
 
-
+![COMP_The same UPA matrix after clustering](https://user-images.githubusercontent.com/79702835/118309392-7cdc6700-b4ed-11eb-9ef7-7d41671925cf.JPG)
+Figure 2: The same UPA matrix after clustering.
    
 See [PLAIN_small Instances](PLAIN_small) as example.
 
