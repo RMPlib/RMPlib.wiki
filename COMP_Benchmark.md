@@ -1,4 +1,4 @@
-The analysis of the permission data provided by SAP ERP customers of a German company indicates, that certain patterns can be identified in industrial 𝑈𝑃𝐴 matrices. Figure 1 shows an example of the 𝑈𝑃𝐴 matrix of a customer with around 10,000 users and over 5 million permissions before the application of a clustering procedure. Each black dot represents a permission 𝑝𝑗 assigned to user 𝑢𝑖 , this means 𝑈 𝑃𝐴𝑖𝑗 = 1.
+The analysis of the permission data provided by SAP ERP customers of a German company indicates, that certain patterns can be identified in industrial 𝑈𝑃𝐴 matrices. Figure 1 shows an example of the 𝑈𝑃𝐴 matrix of a customer with around 10,000 users and over 5 million permissions before the application of a clustering procedure. Each black dot represents a permission 𝑝<sub>j</sub> assigned to user 𝑢<sub>i</sub> , this means 𝑈 𝑃𝐴<sub>ij</sub> = 1.
 
 ![COMP_Exemplary customer UPA matrix before clustering](https://user-images.githubusercontent.com/79702835/118308823-b365b200-b4ec-11eb-847b-348d574426b4.JPG)
 Figure 1: Exemplary customer UPA matrix before clustering.
