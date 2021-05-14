@@ -27,7 +27,7 @@ This platform introduces the RMP as binary matrix decomposition problem, using t
 Based on these definitions, the Basic Role Mining Problem can now be described:
 Given a set of users 𝑈 , a set of permissions 𝑃 and a user-permission assignment 𝑈𝑃𝐴, find a minimal set of Roles 𝑅, a corresponding user-role assignment 𝑈𝐴 and a role-permission assignment 𝑃𝐴, such that each user has exactly the set of permissions granted by the 𝑈𝑃𝐴 matrix.
 
-![UPA-Formel](https://user-images.githubusercontent.com/79702835/118290309-96be7f80-b4d6-11eb-9263-274bfca9d077.JPG)
+![UPA-Formel](https://user-images.githubusercontent.com/79702835/118291487-f4070080-b4d7-11eb-8c87-52444d68b928.JPG)
 
 where ∥.∥1 denotes the 𝐿1-norm for matrices and ⊗ the Boolean
 Matrix Multiplication:
