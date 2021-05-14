@@ -14,3 +14,7 @@ Depending on their size and structure, they are assigned to three different clas
 This work is currently undergoing a double-blind review process. Therefore, all information linking to persons or organizations are anonymized at present, but will be updated at the end of the review process.
 
 ***
+
+[20] Jaideep Vaidya, Vijayalakshmi Atluri, Janice Warner, and Qi Guo. 2010. Role
+Engineering via Prioritized Subset Enumeration. IEEE Transactions on Dependable
+and Secure Computing 7, 3 (2010), 300–314. https://doi.org/10.1109/TDSC.2008.61
