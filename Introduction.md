@@ -32,9 +32,9 @@ Given a set of users 𝑈 , a set of permissions 𝑃 and a user-permission assi
 where ∥.∥1 denotes the 𝐿1-norm for matrices and ⊗ the Boolean
 Matrix Multiplication:
 
+![UA_PA-Formel](https://user-images.githubusercontent.com/79702835/118290438-bb1a5c00-b4d6-11eb-90b3-8f705f080fbc.JPG)
 
-
-The number of deviations which is given by ∥𝐷𝑈𝑃𝐴 − 𝑈𝑃𝐴∥<sub>1</sub> can now be taken into account as further optimization criteria in role mining problems. From this, different variants like Edge RMP, Minimal Noise RMP or 𝛿-approx. RMP of the Role Mining Problem can be defined (see Table 1).
+A tuple 𝜋 := ⟨𝑅,𝑈𝐴, 𝑃𝐴⟩ can be considered one possible solution to the underlying RMP. If constraint (2) is satisfied, the corresponding RBAC solution candidate is said to be 0-consistent. In further variants of the RMP, the 0-consistency-condition is relaxed, which means that the definition of roles and their assignment to users may result in deviations compared to the original 𝑈𝑃𝐴, possibly leading to less roles. Thus, the resulting user-permission assignment 𝐷𝑈𝑃𝐴 can be defined as 𝐷𝑈𝑃𝐴 := 𝑈𝐴 ⊗ 𝑃𝐴. The number of deviations which is given by ∥𝐷𝑈𝑃𝐴 − 𝑈𝑃𝐴∥<sub>1</sub> can now be taken into account as further optimization criteria in role mining problems. From this, different variants like Edge RMP, Minimal Noise RMP or 𝛿-approx. RMP of the Role Mining Problem can be defined (see Table 1).
 
 ![Different variants of the Role Mining Problem](https://user-images.githubusercontent.com/79702835/115887876-a6582480-a452-11eb-9392-37fba6a343ac.JPG)
 
