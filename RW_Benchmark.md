@@ -5,6 +5,5 @@ The current version of RMPlib comprises two benchmark instances (which are shown
 
 ***Table 1: The RW_x benchmark instances.***
 
-   
-See [PLAIN_small Instances](PLAIN_small) as example.
+  
 
