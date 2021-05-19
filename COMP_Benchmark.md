@@ -11,7 +11,7 @@ Figure 2 shows the same 𝑈𝑃𝐴 matrix after the reordering of rows and col
 
 Figure 2: The same UPA matrix after clustering.
    
-See [PLAIN_small Instances](PLAIN_small) as example.
+RMPlib provides a further set of instances, called the COMP_x benchmark, which allows to mine for roles in component-dependent permissions. On this basis, roles can be created whose permissions are all assigned to the same component. Hence, the resulting role can also be assigned to the corresponding component. Now, if users were only assigned roles that belong to the same component, the resulting matrix would have strict block structure. Since in practice there are usually users with permissions spreading across several areas of the organization (e.g. managers), users can be assigned roles belonging to different components. In order to consider this spread feature in RMPlib, the COMP_x benchmark inserts two parameters 𝜎𝑈 𝐴, 𝜎𝑃𝐴 ∈ [0, 1] to allow for noise in permission-to-role-assignments 𝑃𝐴 and role-to-user-assignments 𝑈𝐴. In addition, there are usually a few users, such as administrators, who are assigned permissions across the entire permission spectrum, and therefore cannot be assigned to any specific component (see users at the bottom of Figure 3). For this purpose, the 𝑈𝐴 matrices, underlying the instances of the COMP_x benchmark, are extended by a small number of admin-users whose roles cover all components.
 
 
 ***
