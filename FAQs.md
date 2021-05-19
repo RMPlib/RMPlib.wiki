@@ -3,10 +3,6 @@
 
 ***
 
-This work is currently undergoing a double-blind review process. Therefore, all information linking to persons or organizations are anonymized at present, but will be updated at the end of the review process.
-
-***
-
 **Q1: How can I contribute to _RMPlib_?**    
     If you want to contribute to the _RMPlib_, please contact: xxxxxxxxxx@yyyyyyyyyy.xy
 
