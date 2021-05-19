@@ -40,5 +40,3 @@ A tuple 𝜋 := ⟨𝑅,𝑈𝐴, 𝑃𝐴⟩ can be considered one possible sol
 
 
 ***
-
-This work is currently undergoing a double-blind review process. Therefore, all information linking to persons or organizations are anonymized at present, but will be updated at the end of the review process.
