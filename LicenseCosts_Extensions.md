@@ -581,13 +581,4 @@ Number of License Costs Categories: 5
 | **COMP_04.4.rmp**        |         21 |       4916 |       1514 |       2051 |       1498 |       20,242,800 | 
 
 
-
-
-
-***
-
-
-
-This work is currently undergoing a double-blind review process. Therefore, all information linking to persons or organizations are anonymized at present, but will be updated at the end of the review process.
-
 ***
