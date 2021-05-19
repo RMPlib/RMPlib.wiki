@@ -2,24 +2,27 @@ The analysis of the permission data provided by SAP ERP customers of a German co
 
 ![COMP_Exemplary customer UPA matrix before clustering](https://user-images.githubusercontent.com/79702835/118308823-b365b200-b4ec-11eb-847b-348d574426b4.JPG)
 
-Figure 1: Exemplary customer UPA matrix before clustering.
+***Figure 1: Exemplary customer UPA matrix before clustering.***
 
 
 Figure 2 shows the same 𝑈𝑃𝐴 matrix after the reordering of rows and columns during the clustering procedure. While the 𝑈𝑃𝐴 matrix before clustering already suggests the existence of certain patterns underlying its distribution, the clustering procedure reveals a distinct block structure. Closer examination of the nature of this block structure shows, that the majority of permissions can be uniquely assigned to functional areas of the ERP system. This complies with the methodology of SAP, where permissions belong to functional areas - so-called components - of the SAP system (e.g. accounting, sales and distribution, controlling etc.)
 
 ![COMP_The same UPA matrix after clustering](https://user-images.githubusercontent.com/79702835/118309392-7cdc6700-b4ed-11eb-9ef7-7d41671925cf.JPG)
 
-Figure 2: The same UPA matrix after clustering.
+***Figure 2: The same UPA matrix after clustering.***
    
 RMPlib provides a further set of instances, called the COMP_x benchmark, which allows to mine for roles in component-dependent permissions. On this basis, roles can be created whose permissions are all assigned to the same component. Hence, the resulting role can also be assigned to the corresponding component. Now, if users were only assigned roles that belong to the same component, the resulting matrix would have strict block structure. Since in practice there are usually users with permissions spreading across several areas of the organization (e.g. managers), users can be assigned roles belonging to different components. In order to consider this spread feature in RMPlib, the COMP_x benchmark inserts two parameters 𝜎<sub>UA</sub>, 𝜎<sub>PA</sub> ∈ [0, 1] to allow for noise in permission-to-role-assignments 𝑃𝐴 and role-to-user-assignments 𝑈𝐴. In addition, there are usually a few users, such as administrators, who are assigned permissions across the entire permission spectrum, and therefore cannot be assigned to any specific component (see users at the bottom of Figure 3). For this purpose, the 𝑈𝐴 matrices, underlying the instances of the COMP_x benchmark, are extended by a small number of admin-users whose roles cover all components.
 
 ***Creation of the PA Matrix***
+
 In a first step, to generate the 𝑃𝐴 matrix, roles can be created randomly with consideration of the desired 𝑃𝐴 component densities 𝜌<sub>PA</sub>, 𝑐<sub>i</sub> and the given component assignments. This results in roles, that either contain only permissions belonging to exactly one component (𝜎<sub>PA</sub> = 0) or roles, whose permission set is centered in one component with a small amount of outlier permissions belonging to other components (𝜎<sub>PA</sub> > 0). In both cases, each of the resulting roles, which form the 𝑃𝐴 matrix, is assigned to the component, that, in comparison, contains the most of its permissions.
 
 ***Creation of the UA Matrix***
+
 In a second step, to generate the 𝑈𝐴 matrix, the same methodology is applied at user level. Each user is assigned random roles basedon the desired 𝑈𝐴 component densities 𝜌<sub>UA</sub>,𝑐<sub>i</sub> . Again, a user is either assigned only roles, that strictly belong to a limited amount of components (𝜎<sub>UA</sub> = 0) or a small amount of roles from other components are admitted (𝜎<sub>UA</sub> > 0) to include noise. Additionally, a small number of admin-users is added to the 𝑈𝐴 matrix. These users are assigned a random selection of all roles in the 𝑃𝐴 matrix based on the desired admin density 𝜌<sub>UA</sub>,𝑎𝑑𝑚𝑖𝑛.
 
 ***Creation of the UPA Matrix***
+
 The creation of benchmark instances is again conducted by Boolean matrix multiplication. Depending on the values of the two noise parameters, the obtained benchmark instances can vary from dispersed matrices (𝜎<sub>UA</sub> > 0 ∧ 𝜎<sub>PA</sub> > 0) to partitionable matrices (𝜎<sub>UA</sub> = 0 ∧ 𝜎<sub>PA</sub> = 0). Especially the latter case motivates the use of clustering and partitioning techniques before the actual role mining, as the 𝑈𝑃𝐴 matrix can be partitioned into independent sub-problems.
 
 ***
