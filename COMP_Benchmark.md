@@ -13,9 +13,6 @@ Figure 2: The same UPA matrix after clustering.
    
 See [PLAIN_small Instances](PLAIN_small) as example.
 
-***
-
-This work is currently undergoing a double-blind review process. Therefore, all information linking to persons or organizations are anonymized at present, but will be updated at the end of the review process.
 
 ***
 
