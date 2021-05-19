@@ -39,12 +39,12 @@ It is continuously updated, whenever new best solutions are reported:
 
 | Benchmark Instance      | Role Bound | Best* | Solution Method | Link to Solution |   
 | ----------------------- |:----------:|:-----:|:---------------:|:----------------:| 
-| **PLAIN_medium_01.rmp** |        150 |   151 | addRole-EA [1]  |  _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_  |
-| **PLAIN_medium_02.rmp** |        150 |   416 | addRole-EA [1]  | _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_  |
-| **PLAIN_medium_03.rmp** |        200 |   309 | addRole-EA [1]  | _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_  |
-| **PLAIN_medium_04.rmp** |        200 |   218 | addRole-EA [1]  | _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_  |
-| **PLAIN_medium_05.rmp** |        200 |   497 | addRole-EA [1]  | _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_  |
-| **PLAIN_medium_06.rmp** |        250 |   500 | addRole-EA [1]  | _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution.txt)_  |
+| **PLAIN_medium_01.rmp** |        150 |   151 | addRole-EA [1]  |  _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution/PLAIN_medium/PLAIN_medium_01/PLAIN_medium_01_UA)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution/PLAIN_medium/PLAIN_medium_01/PLAIN_medium_01_PA)_  |
+| **PLAIN_medium_02.rmp** |        150 |   416 | addRole-EA [1]  | _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution/PLAIN_medium/PLAIN_medium_02/PLAIN_medium_02_UA)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution/PLAIN_medium/PLAIN_medium_02/PLAIN_medium_02_PA)_  |
+| **PLAIN_medium_03.rmp** |        200 |   309 | addRole-EA [1]  | _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution/PLAIN_medium/PLAIN_medium_03/PLAIN_medium_03_UA)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution/PLAIN_medium/PLAIN_medium_03/PLAIN_medium_03_PA)_  |
+| **PLAIN_medium_04.rmp** |        200 |   218 | addRole-EA [1]  | _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution/PLAIN_medium/PLAIN_medium_04/PLAIN_medium_04_UA)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution/PLAIN_medium/PLAIN_medium_04/PLAIN_medium_04_PA)_  |
+| **PLAIN_medium_05.rmp** |        200 |   497 | addRole-EA [1]  | _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution/PLAIN_medium/PLAIN_medium_05/PLAIN_medium_05_UA)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution/PLAIN_medium/PLAIN_medium_05/PLAIN_medium_05_PA)_  |
+| **PLAIN_medium_06.rmp** |        250 |   500 | addRole-EA [1]  | _[UA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution/PLAIN_medium/PLAIN_medium_06/PLAIN_medium_06_UA)_, _[PA](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution/PLAIN_medium/PLAIN_medium_06/PLAIN_medium_06_PA)_  |
 
 
 *Minimum number of roles (best solution quality found so far).
