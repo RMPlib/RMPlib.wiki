@@ -13,7 +13,7 @@ Here you can find information on the different benchmark instances and extension
 
 _[Exemplary File Format and Contribution](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution/PLAIN_small/PLAIN_small_01/PLAIN_small_01_UA)_
 
-[Exemplary File Format and Contribution](Exemplary File Format and Contribution)
+[Exemplary File Format and Contribution](https://github.com/RMPlib/RMPlib/wiki/Exemplary-File-Format-and-Contribution)
 
 [FAQs](FAQs) 
 
