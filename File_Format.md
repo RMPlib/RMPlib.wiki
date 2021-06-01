@@ -17,7 +17,7 @@ Figure 1: .rmp file format (example).
 
 .cmpl files extend the user-permission assignments obtained from the .rmp files by a set of compliance conflicts. At this, .rmp and .cmpl files can be combined if they coincide considering the number of permissions. An example of a .cmpl. file, is given in Figure 2. 
 
-![2](https://user-images.githubusercontent.com/79702835/115738111-07b5c000-a38d-11eb-899a-26a95a1504e0.JPG)
+![CMPL_fileformatexample](https://user-images.githubusercontent.com/79702835/120311159-74e73a00-c2d7-11eb-914e-0ab776d0d80e.JPG)
 
 Figure 2: .cmpl file format (example).
 
