@@ -29,7 +29,7 @@ Again, the meta-section of the .cmpl-files informs about the name of the complia
 
 .lic files extend the user-permission assignments obtained from the .rmp files by license costs. Again, .rmp and .lic files can be combined if they coincide considering the number of permissions. An example of a .lic file is given in Figure 3.
 
-![3](https://user-images.githubusercontent.com/79702835/115739180-fcaf5f80-a38d-11eb-8813-a5899a1e59e7.JPG)
+![LIC_fileformatexample](https://user-images.githubusercontent.com/79702835/120311948-6b120680-c2d8-11eb-95df-59dd4752ea84.JPG)
 
 Figure 3: .lic file format (example).
 
