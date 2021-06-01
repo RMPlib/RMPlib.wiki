@@ -9,7 +9,7 @@ Here you can find information on the different benchmark instances and extension
 [COMP Benchmark](COMP_Benchmark)   
 [RW Benchmark](RW_Benchmark)   
 
-[Benchmark Extensions](Benchmark_Extensions)    
+[aBenchmark Extensions](Benchmark_Extensions)    
 
 _[Exemplary File Format and Contribution](https://github.com/RMPlib/RMPlib/blob/main/misc/Solution/PLAIN_small/PLAIN_small_01/PLAIN_small_01_UA)_
 
