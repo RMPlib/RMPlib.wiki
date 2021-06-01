@@ -8,6 +8,9 @@ All files contained in RMPlib are divided into two sections. The meta-section an
 
 ![1](https://user-images.githubusercontent.com/79702835/115737040-1354b700-a38c-11eb-8788-40a6f8cb519f.JPG)
 
+![rmp_fileformatexample](https://user-images.githubusercontent.com/79702835/120310855-2043bf00-c2d7-11eb-8d44-69fa43a0ae09.JPG)
+
+
 Figure 1: .rmp file format (example).
 
 ***
