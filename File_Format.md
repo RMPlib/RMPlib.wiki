@@ -21,7 +21,7 @@ Figure 1: .rmp file format (example).
 
 Figure 2: .cmpl file format (example).
 
-Again, the meta-section of the .cmpl-files informs about the name of the compliance file and copyright terms and gives a short description of the syntax of the data-section as well as the number of permissions and the number of compliance conflicts and severeness classes. The data-section first assigns weights to each severeness class 𝑆𝐶. In this way, weights are defined centrally and can easily be modified, if needed. Subsequently, all compliance conflicts 𝑆𝑜𝐷<sub>0</sub> are listed. Each line represents one compliance conflict, the corresponding severeness class and the concerned permissions. Compliance conflict 𝑆𝑜𝐷0 in Figure 2, for example, is assigned to severeness class 𝑆𝐶3, thus has a weight of 8, and comprises permissions 𝑝0, 𝑝4 and 𝑝6.
+Again, the meta-section of the .cmpl-files informs about the name of the compliance file and copyright terms and gives a short description of the syntax of the data-section as well as the number of permissions and the number of compliance conflicts and severeness classes. The data-section first assigns weights to each severeness class 𝑆𝐶. In this way, weights are defined centrally and can easily be modified, if needed. Subsequently, all compliance conflicts 𝑆𝑜𝐷<sub>0</sub> are listed. Each line represents one compliance conflict, the corresponding severeness class and the concerned permissions. Compliance conflict 𝑆𝑜𝐷<sub>0</sub> in Figure 2, for example, is assigned to severeness class 𝑆𝐶<sub>3</sub>, thus has a weight of 8, and comprises permissions 𝑝<sub>0</sub>, 𝑝<sub>4</sub> and 𝑝<sub>6</sub>.
 
 ***
 
