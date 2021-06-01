@@ -11,7 +11,7 @@ Here you can find information on the different benchmark instances and extension
 
 [Benchmark Extensions](Benchmark_Extensions)    
 
-[Exemplary File Format and Contribution](https://github.com/RMPlib/RMPlib/wiki/Exemplary-File-Format-and-Contribution)
+[Contribution](https://github.com/RMPlib/RMPlib/wiki/Exemplary-File-Format-and-Contribution)
 
 [FAQs](FAQs) 
 
