@@ -41,3 +41,5 @@ At this, the meta-section of .lic-files contains the name of the license costs f
 
 As RMPlib was designed as open access library, contributions containing new best solutions for the benchmark instances of RMPlib or contributions containing new benchmark instances, preferably taken from real-world use cases or extensions and instances applicable for other variants of the RMP are strongly encouraged. Scientists and practitioners, who want to contribute to RMPlib, are invited to review the possibilities of participation and contribution specified in the following.
 
+As it is explained in the FAQs please contact first: xxxxxxxxxx@yyyyyyyyyy.xy if you want to contribute to the RMPlib.
+
