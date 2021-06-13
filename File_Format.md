@@ -49,12 +49,15 @@ First of all, you need your code as text-file or as one of the file formats whic
 1. On the one hand you can upload it over the pull-down menu "Add file" and click then on "Upload files" as it is shown in figure 1.
 
 ![Upload](https://user-images.githubusercontent.com/79702835/121808536-419e9680-cc59-11eb-9832-e342660335fa.JPG)
-Figure 1
+Figure 1: Upload via Drag-and-Drop
 
 After that, you put your file in the red highlighted field via Drag-and-Drop, which is shown in figure 2. You can add additional information and commit it by clicking on the green button.
 
 ![Upload_DragandDrop](https://user-images.githubusercontent.com/79702835/121809245-5f212f80-cc5c-11eb-8fab-ddf703c5edf3.JPG)
-Figure 2
+Figure 2: Upload via Drag-and-Drop
 
 
-2. On the other hand, it is also possible to create a new empty folder, edit it and put the code there via Copy-and-Paste.
+2. On the other hand, it is also possible to create a new empty folder, edit it and put the code there via Copy-and-Paste (Figure 3).
+
+![Upload_CopyandPaste](https://user-images.githubusercontent.com/79702835/121809748-56c9f400-cc5e-11eb-8d40-9a5339469b41.JPG)
+Figure 3: Upload via Copy-and-Paste
