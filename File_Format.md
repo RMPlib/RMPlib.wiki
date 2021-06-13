@@ -43,3 +43,5 @@ As RMPlib was designed as open access library, contributions containing new best
 
 As it is explained in the FAQs please contact first: xxxxxxxxxx@yyyyyyyyyy.xy if you want to contribute to the RMPlib.
 
+Basically there are two possibilities to put your own code in GitHub.
+1. On the one hand you can upload it with the function
