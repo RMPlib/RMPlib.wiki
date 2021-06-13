@@ -43,6 +43,8 @@ As RMPlib was designed as open access library, contributions containing new best
 
 As it is explained in the FAQs please contact first: xxxxxxxxxx@yyyyyyyyyy.xy if you want to contribute to the RMPlib.
 
+***
+
 ***Upload***
 
 First of all, you need your code as text-file or as one of the file formats which are explained above. Then there are basically two possibilities to put your own code in GitHub.
@@ -62,5 +64,8 @@ Figure 2: Upload via Drag-and-Drop
 ![Upload_CopyandPaste](https://user-images.githubusercontent.com/79702835/121809748-56c9f400-cc5e-11eb-8d40-9a5339469b41.JPG)
 Figure 3: Upload via Copy-and-Paste
 
+***
+
 ***Solutions***
 
+In the following it is explained, how the uploaded solutions should look like. The UA- and PA-matrices have to be uploaded into two seperate folders. As already explained in the 
