@@ -34,3 +34,6 @@ Again, the meta-section of the .cmpl-files informs about the name of the complia
 Figure 3: .lic file format (example).
 
 At this, the meta-section of .lic-files contains the name of the license costs file, copyright terms, a short description of the syntax of the data-section as well as the number of permissions and the number of different license categories. The data-section first assigns different prices to each license category LC. Subsequently, each permission is assigned to one license category.
+
+***
+
