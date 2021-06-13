@@ -89,4 +89,5 @@ If you upload an PA-matrix, there should also be the number of permissions and r
 The data-section contains the permission-role assignment P𝐴. The lines in this section aren't introduced by a # as first character.
 Each line of the data-section represents one role r<sub>i</sub> followed by the permissions p<sub>j</sub> assigned to this role. An example of the structure of this files is given in Figure 8.
 
-
+![PA_example](https://user-images.githubusercontent.com/79702835/121812712-44a18300-cc69-11eb-92b8-6990522c4d56.JPG)
+Figure 8: PA-matrix (example)
