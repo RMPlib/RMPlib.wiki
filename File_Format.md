@@ -61,3 +61,6 @@ Figure 2: Upload via Drag-and-Drop
 
 ![Upload_CopyandPaste](https://user-images.githubusercontent.com/79702835/121809748-56c9f400-cc5e-11eb-8d40-9a5339469b41.JPG)
 Figure 3: Upload via Copy-and-Paste
+
+***Solutions***
+
