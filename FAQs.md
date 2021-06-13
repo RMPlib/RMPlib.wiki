@@ -6,7 +6,7 @@
 **Q1: How can I contribute to _RMPlib_?**    
     If you want to contribute to the _RMPlib_, please contact: xxxxxxxxxx@yyyyyyyyyy.xy
 
-Then you can find a short description of how to contribute [here](https://github.com/RMPlib/RMPlib/wiki/Contribution).
+Then you can find a short description of how to contribute [here](https://github.com/RMPlib/RMPlib/wiki/File_Format).
 
 ***
 
