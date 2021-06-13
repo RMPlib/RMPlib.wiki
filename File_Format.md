@@ -51,3 +51,5 @@ Figure 1
 
 After that, you put your file in the red highlighted field via Drag-and-Drop, which is shown in figure 2. You can add additional information and commit it by clicking on the green button.
 
+![Upload_DragandDrop](https://user-images.githubusercontent.com/79702835/121808539-43685a00-cc59-11eb-8361-7437964df122.JPG)
+Figure 2
