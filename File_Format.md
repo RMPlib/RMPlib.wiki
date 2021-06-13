@@ -43,10 +43,11 @@ As RMPlib was designed as open access library, contributions containing new best
 
 As it is explained in the FAQs please contact first: xxxxxxxxxx@yyyyyyyyyy.xy if you want to contribute to the RMPlib.
 
-Basically there are two possibilities to put your own code in GitHub.
+First of all, you need your code as text-file or as one of the file formats which are explained above. Then there are basically two possibilities to put your own code in GitHub.
 1. On the one hand you can upload it over the pull-down menu "Add file" and click then on "Upload files" as it is shown in figure 1.
 
 ![Upload](https://user-images.githubusercontent.com/79702835/121808536-419e9680-cc59-11eb-9832-e342660335fa.JPG)
 Figure 1
 
-After that, 
+After that, you put your file in the red highlighted field via Drag-and-Drop, which is shown in figure 2. You can add additional information and commit it by clicking on the green button.
+
