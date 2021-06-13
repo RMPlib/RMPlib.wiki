@@ -80,4 +80,13 @@ If you upload an UA-matrix, there should also be the number of users and roles i
 The data-section contains the user-role assignment 𝑈𝐴. The lines in this section aren't introduced by a # as first character.
 Each line of the data-section represents one user 𝑢<sub>i</sub> followed by the roles r<sub>j</sub> assigned to this user. An example of the structure of this files is given in Figure 7.
 
+![UA_example](https://user-images.githubusercontent.com/79702835/121812261-7d405d00-cc67-11eb-8119-e8709be9a28c.JPG)
+Figure 7: UA-matrix (example)
+
+***PA-matrix***
+
+If you upload an PA-matrix, there should also be the number of permissions and roles in the meta-section.
+The data-section contains the permission-role assignment P𝐴. The lines in this section aren't introduced by a # as first character.
+Each line of the data-section represents one role r<sub>i</sub> followed by the permissions p<sub>j</sub> assigned to this role. An example of the structure of this files is given in Figure 8.
+
 
