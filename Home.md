@@ -11,7 +11,6 @@ Here you can find information on the different benchmark instances and extension
 
 [Benchmark Extensions](Benchmark_Extensions)    
 
-[Contribution](https://github.com/RMPlib/RMPlib/wiki/Contribution)
 
 [FAQs](FAQs) 
 
