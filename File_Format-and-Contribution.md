@@ -50,24 +50,34 @@ As it is explained in the FAQs please contact first: xxxxxxxxxx@yyyyyyyyyy.xy if
 ***Upload***
 
 First of all, you need your code as text-file or as one of the file formats which are explained above. Then there are basically two possibilities to put your own code in GitHub.
-1. On the one hand you can upload it over the pull-down menu "Add file" and click then on "Upload files" as it is shown in figure 1.
+1. On the one hand you can upload it over the pull-down menu "Add file" and click then on "Upload files" as it is shown in figure 4.
 
 ![Upload](https://user-images.githubusercontent.com/79702835/121808536-419e9680-cc59-11eb-9832-e342660335fa.JPG)
-Figure 1: Upload via Drag-and-Drop
+Figure 4: Upload via Drag-and-Drop
 
-After that, you put your file in the red highlighted field via Drag-and-Drop, which is shown in figure 2. You can add additional information and commit it by clicking on the green button.
+After that, you put your file in the red highlighted field via Drag-and-Drop, which is shown in figure 5. You can add additional information and commit it by clicking on the green button.
 
 ![Upload_DragandDrop](https://user-images.githubusercontent.com/79702835/121809245-5f212f80-cc5c-11eb-8fab-ddf703c5edf3.JPG)
-Figure 2: Upload via Drag-and-Drop
+Figure 5: Upload via Drag-and-Drop
 
 
-2. On the other hand, it is also possible to create a new empty folder, edit it and put the code there via Copy-and-Paste (Figure 3).
+2. On the other hand, it is also possible to create a new empty folder, edit it and put the code there via Copy-and-Paste (Figure 6).
 
 ![Upload_CopyandPaste](https://user-images.githubusercontent.com/79702835/121809748-56c9f400-cc5e-11eb-8d40-9a5339469b41.JPG)
-Figure 3: Upload via Copy-and-Paste
+Figure 6: Upload via Copy-and-Paste
 
 ***
 
 ***Solutions***
 
-In the following it is explained, how the uploaded solutions should look like. The UA- and PA-matrices have to be uploaded into two seperate folders. As already explained in the 
+In the following it is explained, how the uploaded solutions should look like. The UA- and PA-matrices have to be uploaded into two seperate folders. As already explained in the File-Format section, all files contained in RMPlib are divided into two sections. The meta-section and the data-section. The meta-section is introduced by a # as first character in each line. The data-section contains the explicit benchmark instance data.
+
+In the meta-section, the name of the benchmark instance is mentioned firstly. Then there should be included copyright terms and a short description of the syntax of the data part. 
+
+***UA-matrix***
+
+If you upload an UA-matrix, there should also be the number of users and roles in the meta-section.
+The data-section contains the user-role assignment 𝑈𝐴. The lines in this section aren't introduced by a # as first character.
+Each line of the data-section represents one user 𝑢<sub>i</sub> followed by the roles r<sub>j</sub> assigned to this user. An example of the structure of this files is given in Figure 7.
+
+
