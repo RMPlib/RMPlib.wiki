@@ -47,27 +47,6 @@ As it is explained in the FAQs please contact first: xxxxxxxxxx@yyyyyyyyyy.xy if
 
 ***
 
-***Upload***
-
-First of all, you need your code as text-file or as one of the file formats which are explained above. Then there are basically two possibilities to put your own code in GitHub.
-1. On the one hand you can upload it over the pull-down menu "Add file" and click then on "Upload files" as it is shown in figure 4.
-
-![Upload](https://user-images.githubusercontent.com/79702835/121808536-419e9680-cc59-11eb-9832-e342660335fa.JPG)
-Figure 4: Upload via Drag-and-Drop
-
-After that, you put your file in the red highlighted field via Drag-and-Drop, which is shown in figure 5. You can add additional information and commit it by clicking on the green button.
-
-![Upload_DragandDrop](https://user-images.githubusercontent.com/79702835/121809245-5f212f80-cc5c-11eb-8fab-ddf703c5edf3.JPG)
-Figure 5: Upload via Drag-and-Drop
-
-
-2. On the other hand, it is also possible to create a new empty folder, edit it and put the code there via Copy-and-Paste (Figure 6).
-
-![Upload_CopyandPaste](https://user-images.githubusercontent.com/79702835/121809748-56c9f400-cc5e-11eb-8d40-9a5339469b41.JPG)
-Figure 6: Upload via Copy-and-Paste
-
-***
-
 ***Solutions***
 
 In the following it is explained, how the uploaded solutions should look like. The UA- and PA-matrices have to be uploaded into two seperate folders. As already explained in the File-Format section, all files contained in RMPlib are divided into two sections. The meta-section and the data-section. The meta-section is introduced by a # as first character in each line. The data-section contains the explicit benchmark instance data.
