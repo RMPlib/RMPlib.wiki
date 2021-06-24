@@ -24,8 +24,6 @@ This table gives an overview of the different prices for each license costs cate
 
 In the following, all license costs extension files are described and analyzed.
 
-So far, the analysis of LIC_50_1.lic is below given as an example. The inclusion of all other _.lic_ files is currently being prepared.
-
 ***
 
 ### LIC_50_1.lic
