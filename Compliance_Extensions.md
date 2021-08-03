@@ -43,8 +43,8 @@ Number of Severeness Classes: 5
 
 | Benchmark Instance        |  Compliance Score   |
 | ------------------------- |:-------------------:|
-|  **PLAIN_small_01.rmp**   |                653  |
-|  **PLAIN_small_02.rmp**   |                724  |
+|  **PLAIN_small_01.rmp**   |                740  |
+|  **PLAIN_small_02.rmp**   |                1867  |
 
 
 ***
