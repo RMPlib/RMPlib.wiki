@@ -8,6 +8,7 @@ Here you can find information on the different benchmark instances and extension
 [PLAIN Benchmark](PLAIN_Benchmark)   
 [COMP Benchmark](COMP_Benchmark)   
 [RW Benchmark](RW_Benchmark)   
+[2LEVEL Benchmark](2LEVEL_Benchmark)   
 
 [Benchmark Extensions](Benchmark_Extensions)    
 
