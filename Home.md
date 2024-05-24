@@ -11,7 +11,8 @@ Here you can find information on the different benchmark instances and extension
 
 [Benchmark Extensions](Benchmark_Extensions)    
 
-[2LEVEL Benchmark](2LEVEL_Benchmark)   
+[2LEVEL Benchmark](2LEVEL_Benchmark)  
+[Dynamic Role Mining](Dynamic Role Mining)   
 
 [FAQs](FAQs) 
 
