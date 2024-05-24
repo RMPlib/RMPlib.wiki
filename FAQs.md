@@ -14,6 +14,7 @@ As the _RMPlib_ was designed as open access library, contributions containing ne
 ***
 
 **Q3: How can I cite the _RPMlib_?**   
+You can refer to the corresponding paper:
 Anderer, S., Scheuermann, B., Mostaghim, S., Bauerle, P., and Beil, M. (2021).    
 ***RMPlib: A library of benchmarks for the role mining problem.***    
 In: Proceedings of the 26th ACM Symposium on Access Control Models and Technologies, SACMAT ’21, page 3–13, New York, NY, USA. Association for Computing Machinery.    
