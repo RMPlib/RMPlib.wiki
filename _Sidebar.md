@@ -1,6 +1,6 @@
 **[Home](Home)**   
 **[Introduction](Introduction)**   
-**[Description of File Format and Contribution](https://github.com/RMPlib/RMPlib/wiki/File_Format-and-Contribution)   **   
+**[Description of File Format and Contribution](https://github.com/RMPlib/RMPlib/wiki/File_Format-and-Contribution)**      
 **[PLAIN Benchmark](PLAIN_Benchmark)**    
 [- PLAIN_small Instances](PLAIN_small)     
 [- PLAIN_medium Instances](PLAIN_medium)      
