@@ -17,7 +17,7 @@ As the _RMPlib_ was designed as open access library, contributions containing ne
 You can refer to the corresponding paper:   
     
 ***RMPlib: A library of benchmarks for the role mining problem.***    
-Simon Anderer, Bernd Scheuermann, Sanaz Mostaghim, Patrick Bauerle, and Matthias Beil, M. (2021).
+Simon Anderer, Bernd Scheuermann, Sanaz Mostaghim, Patrick Bauerle, and Matthias Beil, M. (2021).    
 _Proceedings of the 26th ACM Symposium on Access Control Models and Technologies, SACMAT ’21, page 3–13, New York, NY, USA. Association for Computing Machinery._    
 https://doi.org/10.1145/3450569.3463566 
 
