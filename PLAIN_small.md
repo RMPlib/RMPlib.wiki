@@ -62,7 +62,7 @@ _[https://doi.org/10.5220/0010025401550166](https://doi.org/10.5220/001002540155
 
 
 **[2] Evolutionary Optimization of Roles for Access Control in Enterprise Resource Planning Systems.**    
-Simon Anderer, Bernd Scheuermann, and Sanaz Mostaghim. 2020.   
+Simon Anderer, Bernd Scheuermann, and Sanaz Mostaghim. 2023.   
 _Computational Intelligence. IJCCI 2021. Studies in Computational Intelligence, vol 1119. Springer, Cham._   
 _[https://doi.org/10.1007/978-3-031-46221-4_1](https://doi.org/10.1007/978-3-031-46221-4_1)_
 
