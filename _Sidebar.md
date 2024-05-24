@@ -10,5 +10,6 @@
 **[Benchmark Extensions](Benchmark_Extensions)**   
 [- Compliance Extensions](Compliance_Extensions)     
 [- Licence Costs Extensions](LicenseCosts_Extensions)     
-**[2LEVEL Benchmark](2LEVEL_Benchmark)**   
+**[2LEVEL Benchmark](2LEVEL_Benchmark)**  
+**[Dynamic Role Mining](Dynamic_Role_Mining)**   
 **[FAQs](FAQs)**
