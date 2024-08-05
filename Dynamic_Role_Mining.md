@@ -7,7 +7,7 @@ Simon Anderer, Tobias Kempter, Bernd Scheuermann, and Sanaz Mostaghim. 2021.
 _Proceedings of the 13th International Joint Conference on Computational Intelligence, IJCCI 2021, SCITEPRESS, 2021, pp. 37–48._   
 _[https://doi.org/10.5220/0010654000003063](https://doi.org/10.5220/0010654000003063)_
 
-and
+
 Simon Anderer, Tobias Kempter, Bernd Scheuermann, and Sanaz Mostaghim. 2023. 
 **Dynamic Optimization of Role Concepts for Role-Based Access Control Using Evolutionary Algorithms.**    
 _Springer Nature Computer Science, 4, 416 (2023)._   
