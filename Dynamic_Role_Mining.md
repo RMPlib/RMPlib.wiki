@@ -4,14 +4,14 @@ For a definition of the Dynamic Role Mining Problem and a methodology on how to 
 
 Simon Anderer, Tobias Kempter, Bernd Scheuermann, and Sanaz Mostaghim. 2021.    
 **The Dynamic Role Mining Problem: Role Mining in Dynamically Changing Business Environments.**      
-In: Proceedings of the 13th International Joint Conference on Computational Intelligence, IJCCI 2021, SCITEPRESS, 2021, pp. 37–48.    
-[https://doi.org/10.5220/0010654000003063](https://doi.org/10.5220/0010654000003063)
+_In: Proceedings of the 13th International Joint Conference on Computational Intelligence, IJCCI 2021, SCITEPRESS, 2021, pp. 37–48._    
+_[https://doi.org/10.5220/0010654000003063](https://doi.org/10.5220/0010654000003063)_
 
 
 Simon Anderer, Tobias Kempter, Bernd Scheuermann, and Sanaz Mostaghim. 2023.    
 **Dynamic Optimization of Role Concepts for Role-Based Access Control Using Evolutionary Algorithms.**    
-In: Springer Nature Computer Science, 4, 416 (2023).   
-[https://doi.org/10.1007/s42979-023-01805-1](https://doi.org/10.1007/s42979-023-01805-1)
+_In: Springer Nature Computer Science, 4, 416 (2023)._   
+_[https://doi.org/10.1007/s42979-023-01805-1](https://doi.org/10.1007/s42979-023-01805-1)_
 
 ***
 
@@ -21,11 +21,11 @@ The following papers contain a methodology on how to use the benchmarks of RMPli
 
 Simon Anderer, Nicolas Justen, Bernd Scheuermann, and Sanaz Mostaghim. (2023).   
 ***Interactive Role Mining Including Expert Knowledge into Evolutionary Algorithms.***    
-In: Proceedings of the 15th International Joint Conference on Computational Intelligence ECTA - Volume 1, 151-162, 2023 , Rome, Italy   
-https://doi.org/10.5220/0012153000003595
+_In: Proceedings of the 15th International Joint Conference on Computational Intelligence ECTA - Volume 1, 151-162, 2023 , Rome, Italy_   
+_https://doi.org/10.5220/0012153000003595_
 
 Simon Anderer, Nicolas Justen, Bernd Scheuermann, and Sanaz Mostaghim. (2024).    
 ***Survival Strategies for Evolutionary Role Mining Algorithms Using Expert Knowledge.***      
-In: Proceedings of the Genetic and Evolutionary Computation Conference Companion (GECCO '24 Companion). Association for Computing Machinery, New York, NY, USA, 623–626.    
-https://doi.org/10.1145/3638530.3654183   
+_In: Proceedings of the Genetic and Evolutionary Computation Conference Companion (GECCO '24 Companion). Association for Computing Machinery, New York, NY, USA, 623–626._    
+_https://doi.org/10.1145/3638530.3654183_   
  
