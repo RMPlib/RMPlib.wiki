@@ -1,6 +1,6 @@
 ### Dynamic Role Mininig
 
-For a definition of the Dynamic Role Mining Problem and a methodology on how to adapt the benchmarks of RMPlib to make them usable for dynamic role mining, see:
+For a definition of the Dynamic Role Mining Problem and a methodology on how to adapt the benchmarks of ***RMPlib*** to make them usable for dynamic role mining, see:
 
 **The Dynamic Role Mining Problem: Role Mining in Dynamically Changing Business Environments.**    
 Simon Anderer, Tobias Kempter, Bernd Scheuermann, and Sanaz Mostaghim. 2021.   
