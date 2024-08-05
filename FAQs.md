@@ -9,8 +9,7 @@
 ***
 
 **Q2:How is _RMPlib_ licensed**  
-_RMPlib_ is licensed under a
-[Creative Commons Attribution-NonCommercial 4.0 International License][cc-by-nc].
+_RMPlib_ is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License, see README.md.
 
 
 ***
