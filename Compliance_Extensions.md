@@ -621,13 +621,13 @@ Number of Severeness Classes: 5
 
 
 [1] Ninghui Li, Mahesh V. Tripunitara, and Ziad Bizri. 2007.    
-**On Mutually Exclusive Roles and Separation-of-Duty.**
+**On Mutually Exclusive Roles and Separation-of-Duty.**    
 _In: ACM Trans. Inf. Syst. Secur. 10, 2 (May 2007), 5–es._   
 _https://doi.org/10.1145/1237500.1237501_   
 
 [2] Prasuna Sarana, Arindam Roy, Shamik Sural, Jaideep Vaidya, and Vijayalakshmi Atluri. 2015.    
 **Role Mining in the Presence of Separation of Duty Constraints.**   
 _In: Proceedings of the 11th International Conference on Information Systems Security - Volume 9478 (Kolkata, India) (ICISS 2015)._    
-_Springer-Verlag, Berlin, Heidelberg, 98–117._
-_https://doi.org/10.1007/978-3-319-26961-0_7_
+_Springer-Verlag, Berlin, Heidelberg, 98–117._   
+_https://doi.org/10.1007/978-3-319-26961-0_7_   
 ***
