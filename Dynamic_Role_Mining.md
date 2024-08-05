@@ -4,7 +4,7 @@ For a definition of the Dynamic Role Mining Problem and a methodology on how to 
 
 Simon Anderer, Tobias Kempter, Bernd Scheuermann, and Sanaz Mostaghim. 2021. 
 **The Dynamic Role Mining Problem: Role Mining in Dynamically Changing Business Environments.**      
-In: Proceedings of the 13th International Joint Conference on Computational Intelligence, IJCCI 2021, SCITEPRESS, 2021, pp. 37–48.
+In: Proceedings of the 13th International Joint Conference on Computational Intelligence, IJCCI 2021, SCITEPRESS, 2021, pp. 37–48.    
 [https://doi.org/10.5220/0010654000003063](https://doi.org/10.5220/0010654000003063)
 
 
