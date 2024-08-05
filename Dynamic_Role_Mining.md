@@ -1,4 +1,4 @@
-# Dynamic Role Mininig
+### Dynamic Role Mininig
 
 For a definition of the Dynamic Role Mining Problem and a methodology on how to adapt the benchmarks of RMPlib to make them usable for dynamic role mining, see:
 
@@ -16,9 +16,9 @@ _[https://doi.org/10.1007/s42979-023-01805-1](https://doi.org/10.1007/s42979-023
 
 ***
 
-# Interactive Role Mining   
+### Interactive Role Mining   
 
-The data sets in this folder contain the sets of good roles used for the experiments on interactive role mining based on the RMPlib benchmark instances **PLAIN_small_02**,  **PLAIN_small_05** and **PLAIN_medium_01** as described in:
+The following papers contain a methodology on how to use the benchmarks of RMPlib to investigate Interactive Role Mining:
 
 Anderer, S., Justen, N., Scheuermann, B., and Mostaghim, S. (2023).   
 ***Interactive Role Mining Including Expert Knowledge into Evolutionary Algorithms.***    
@@ -29,5 +29,4 @@ Anderer, S., Justen, N., Scheuermann, B., and Mostaghim, S. (2024).
 ***Survival Strategies for Evolutionary Role Mining Algorithms Using Expert Knowledge.***      
 In: Proceedings of the Genetic and Evolutionary Computation Conference Companion (GECCO '24 Companion). Association for Computing Machinery, New York, NY, USA, 623–626.    
 https://doi.org/10.1145/3638530.3654183   
-
-These papers also contains a methotology to derive similar setst of roles for the other benchmark instances available in RMPlib. 
+ 
