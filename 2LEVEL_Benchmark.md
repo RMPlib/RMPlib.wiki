@@ -1,6 +1,6 @@
 For a definition of the Basic Two-level Role Mining Problem (B2L-RMP) and the Constrained Two-Level Role Mining Problem (C2L-RMP), see:
 
-_Simon Anderer, Falk Schrader, Bernd Scheuermann, and Sanaz Mostaghim. 2022._
+_Simon Anderer, Falk Schrader, Bernd Scheuermann, and Sanaz Mostaghim. 2022._   
 **Algorithms for the Constrained Two-Level Role Mining Problem.**      
 _Evolutionary Computation in Combinatorial Optimization. EvoCOP 2022. Lecture Notes in Computer Science, vol 13222. Springer, Cham._   
 _[https://doi.org/10.1007/978-3-031-04148-8_6](https://doi.org/10.1007/978-3-031-04148-8_6)_
