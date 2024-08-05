@@ -8,5 +8,5 @@ Information on how to include the further optimizuation objectives into a multi-
 
 Simon Anderer, Bernd Scheuermann, and Sanaz Mostaghim. 2024.  
 **Studies on Multi-objective Role Mining in ERP Systems.**    
-_Lecture Notes in Computer Science: Evolutionary Computation in Combinatorial Optimization. Springer Nature Switzerland._   
+_In: Lecture Notes in Computer Science: Evolutionary Computation in Combinatorial Optimization. Springer Nature Switzerland._   
 _[https://doi.org/10.1007/978-3-031-57712-3_6](https://doi.org/10.1007/978-3-031-57712-3_6)_
