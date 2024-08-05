@@ -20,12 +20,12 @@ _[https://doi.org/10.1007/s42979-023-01805-1](https://doi.org/10.1007/s42979-023
 
 The following papers contain a methodology on how to use the benchmarks of RMPlib to investigate Interactive Role Mining:
 
-Anderer, S., Justen, N., Scheuermann, B., and Mostaghim, S. (2023).   
+Simon Anderer, Nicolas Justen, Bernd Scheuermann, and Sanaz Mostaghim. (2023).   
 ***Interactive Role Mining Including Expert Knowledge into Evolutionary Algorithms.***    
 In: Proceedings of the 15th International Joint Conference on Computational Intelligence ECTA - Volume 1, 151-162, 2023 , Rome, Italy   
 https://doi.org/10.5220/0012153000003595
 
-Anderer, S., Justen, N., Scheuermann, B., and Mostaghim, S. (2024).    
+Simon Anderer, Nicolas Justen, Bernd Scheuermann, and Sanaz Mostaghim. (2024).    
 ***Survival Strategies for Evolutionary Role Mining Algorithms Using Expert Knowledge.***      
 In: Proceedings of the Genetic and Evolutionary Computation Conference Companion (GECCO '24 Companion). Association for Computing Machinery, New York, NY, USA, 623–626.    
 https://doi.org/10.1145/3638530.3654183   
